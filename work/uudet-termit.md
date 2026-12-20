@@ -157,3 +157,9 @@
   - sea bream → hammasahven (Sparidae = hammasahvenet); pollock → alaskanseiti (avain pollock-alaska); shad → pilkkusilli (Alosa); white admiral → kuusamaperhonen
   - jack o'lantern → lyhtysieni: Omphalotus-lajille ei löytynyt suomenkielistä nimeä
   - aqua vitae → akvaviitti (nimi on johdettu aqua vitaesta)
+
+## Modien katselmointi (2026-12-20)
+- 9 660 tekstistä korjattiin ~140 (wildcraftfruit 32, bovinae 8, capreolinae 6, sirenia 0, elephantidae 8, primitivesurvival 10, pienet modit ja Shipwright-ryhmä 24) + omat yhtenäistykset
+- Linjaukset: havupuiden leaves → neulaset; growth → "X:n verso" (55 yhdyssanamuotoa muutettu); stag moose cow/bull → peurahirvilehmä/-sonni; plum/cherryplum ilman väriä kun englannissakin; tick → päivityskerta; True/False → Kyllä/Ei; angled sail → vino purje
+- Sulkeiden alkukirjain: seuraa englantia (Primitive Survivalista peruttu 23 pelkkää pienennystä); FotSA-modeissa tilat pienellä
+- Kielilista: modissa assets/game/lang/languages.json, jossa suomen nimi "Suomi" (pelissä "Viimeistely"); toimivuus varmistetaan pelissä

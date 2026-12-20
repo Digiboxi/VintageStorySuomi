@@ -161,4 +161,9 @@ Kun termiä ei löydy tästä, katsotaan erän `examples`-kentän vanhoja kään
 | construction site (Shipwright) | rakennuspaikka |
 | frame / super / brood box (mehiläiset) | kehä / hunajalaatikko / sikiölaatikko |
 | map marker | karttamerkki |
+| growth (Wildcraft) | X:n verso ("Tyrnin verso", "Kuollut tyrnin verso") |
+| havupuun leaves | neulaset ("Pinjan neulaset ({0})") |
+| tick (asetus) / True, False | päivityskerta / Kyllä, Ei |
 | Wildcraftin hedelmä- ja kasvinimet | work/wcf-nimet.json |
+
+Sulkeiden alkukirjain seuraa englantia kuten pelissä. Poikkeus: FotSA-eläinmodien englanti on kokonaan Title Casea, joten niissä tilat ovat pienellä ("(naaras)", "(suolattu)").

@@ -1,0 +1,9 @@
+{
+ "game:fruittree-foliage-stonepine": "Pinjan neulaset ({0})",
+ "game:fruittree-foliage-cedar": "Siperiansembran neulaset ({0})",
+ "game:fruittree-foliage-yew": "Marjakuusen neulaset ({0})",
+ "block-honeydewmelon-vine-*": "Kasvava hunajameloninköynnös",
+ "block-honeydewmelon-vine-3-normal": "Kypsä hunajameloninköynnös",
+ "block-honeydewmelon-vine-3-blooming": "Kukkiva hunajameloninköynnös",
+ "block-honeydewmelon-vine-4-withered": "Kuihtunut hunajameloninköynnös"
+}

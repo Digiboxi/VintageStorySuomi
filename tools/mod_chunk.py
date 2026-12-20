@@ -89,7 +89,7 @@ def main() -> None:
                  for v, ks in groups.items() if ks[0] not in skip]
         if not items:
             continue
-        existing = sorted(BATCHES.glob(f"{domain}-*.json"))
+        existing = sorted(BATCHES.glob(f"{domain}-[0-8][0-9][0-9].json"))  # 9NN = katselmointierät
         n = int(existing[-1].stem.rsplit("-", 1)[1]) if existing else 0
         batch: list[dict] = []
         words = 0

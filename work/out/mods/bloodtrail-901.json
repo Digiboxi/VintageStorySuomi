@@ -1,0 +1,9 @@
+{
+ "Config.Hint.Client": "Paikallinen visuaalinen tehoste päälle/pois.",
+ "Config.Hint.MinBloodParticlesAmount": "Vähimmäismäärä päivityskertaa kohden.",
+ "Config.Hint.MinBloodParticleAmountRunning": "Vähimmäismäärä päivityskertaa kohden, kun olento juoksee.",
+ "Config.Hint.MaxBloodParticlesAmount": "Enimmäismäärä päivityskertaa kohden.",
+ "Config.Hint.MaxBloodParticlesAmountRunning": "Enimmäismäärä päivityskertaa kohden, kun olento juoksee.",
+ "Config.Hint.BleedDamageTick": "Kuinka usein verenvuotovahinkoa tulee (1.0 = kerran sekunnissa).",
+ "Config.Hint.BleedDamage": "Menetetyn terveyden määrä kerralla."
+}

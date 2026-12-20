@@ -1,0 +1,7 @@
+{
+ "time-opt-1": "12 h",
+ "time-opt-2": "24 h",
+ "riftactivity-opt-1": "Kyllä",
+ "riftactivity-opt-2": "Ei",
+ "riftactivity-opt-tooltip": "Kyllä – näyttää ajan repeämien aktiivisuuden seuraavaan muutokseen\nEi – näyttää vain repeämien aktiivisuuden"
+}

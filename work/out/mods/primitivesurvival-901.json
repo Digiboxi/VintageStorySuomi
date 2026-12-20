@@ -1,0 +1,12 @@
+{
+ "game:recipeingredient-item-jerky-fish-*": "kalakuivaliha",
+ "game:recipeingredient-item-jerky-redmeat-*": "punalihakuivaliha",
+ "game:recipeingredient-item-jerky-bushmeat-*": "villieläinkuivaliha",
+ "game:recipeingredient-item-snakemeat-raw": "käärmeenliha",
+ "game:recipeingredient-item-crabmeat-raw": "ravunliha",
+ "game:recipeingredient-item-curedsmokedmeat-redmeat-raw": "suolattu savustettu punaliha",
+ "game:recipeingredient-item-curedsmokedmeat-bushmeat-raw": "suolattu savustettu villieläinliha",
+ "game:recipeingredient-item-curedsmokedmeat-poultry-raw": "suolattu savustettu siipikarja",
+ "game:recipeingredient-item-curedsmokedmeat-fish-raw": "suolattu savustettu kala",
+ "recipeingredient-item-jerky-insturmentalcase": "kuivaliha"
+}

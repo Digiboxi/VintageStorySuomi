@@ -24,7 +24,7 @@
 	"slot-incompatible-block": "Kannettavaa kuutiota ei voi asettaa tähän paikkaan",
 	"slot-inventory-open": "Toinen pelaaja käyttää tätä",
 	"cannot-swap-back": "Kannettavaa esinettä ei voi siirtää selkään",
-	"nothing-carried": "Selässä ei kanneta mitään",
+	"nothing-carried": "Selässä ei ole mitään",
 	"entity-not-found": "Kohdeolentoa ei löytynyt",
 	"entity-out-of-reach": "Kohdeolento on liian kaukana",
 	"attach-failed": "Kuution kiinnittämisessä tapahtui virhe",
