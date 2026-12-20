@@ -1,0 +1,14 @@
+{
+	"poor-ore-chunk": "Köyhä {0} -kimpale",
+	"medium-ore-chunk": "Keskirikas {0} -kimpale",
+	"rich-ore-chunk": "Rikas {0} -kimpale",
+	"bountiful-ore-chunk": "Erittäin rikas {0} -kimpale",
+	"poor-crystallizedore-chunk": "Köyhä kiteytynyt {0} -kimpale",
+	"medium-crystallizedore-chunk": "Keskirikas kiteytynyt {0} -kimpale",
+	"rich-crystallizedore-chunk": "Rikas kiteytynyt {0} -kimpale",
+	"bountiful-crystallizedore-chunk": "Erittäin rikas kiteytynyt {0} -kimpale",
+	"ore-grade-poor": "Laatu: köyhä",
+	"ore-grade-medium": "Laatu: keskirikas",
+	"ore-grade-rich": "Laatu: rikas",
+	"ore-grade-bountiful": "Laatu: erittäin rikas"
+}

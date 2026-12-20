@@ -117,6 +117,8 @@ Kun termiä ei löydy tästä, katsotaan erän `examples`-kentän vanhoja kään
 | temporal storm | aikamyrsky |
 | cassava | kassava |
 | plank | lauta |
+| ore grade poor / medium / rich / bountiful | köyhä / keskirikas / rikas / erittäin rikas ("Rikas {0} -kimpale", "Laatu: rikas") |
+| crystallized (malmi) | kiteytynyt |
 | The Devastation / The Lens / the Rot | Tuhomaa / Linssi / Mätä |
 | Traveler (tarinahahmo) | Kulkija |
 | mead | sima |
