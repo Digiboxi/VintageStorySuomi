@@ -89,10 +89,7 @@ Testiasennuksen polku (Flatpak): `~/.var/app/at.vintagestory.VintageStory/config
 - 24 modia ilman `fi.json`:ia: `assets/<modid>/lang/fi.json` (ja tarvittaessa `assets/game/lang/fi.json`) samaan modiin.
 - Tarkistetaan ensin, onko joku jo tehnyt käännöksen vintage-story-mods-Crowdiniin.
 
-**Vaihe 6 – Upstream**
-- Tarkistetut käännökset Crowdiniin (vintage-story-game). Jos Finnish-oikolukijaa ei ole, pyydetään roolia tai hyväksyntää projektin ylläpitäjiltä.
-- Ilmoitetaan "Viimeistely"-virheestä.
-- Vapaaehtoisesti: modin julkaisu ModDB:ssä.
+**Vaihe 6 – Upstream: ei tehdä.** Päätetty 2026-12-20: käännös pidetään omana paikallisena modina. Mitään ei viedä Crowdiniin eikä julkaista ModDB:ssä.
 
 **Pelipäivitykset:** `extract.py` ajetaan uutta versiota vasten. Se listaa uudet ja muuttuneet avaimet, ja vain ne käännetään.
 
@@ -116,6 +113,6 @@ Testiasennuksen polku (Flatpak): `~/.var/app/at.vintagestory.VintageStory/config
 
 ## 8. Avoimet asiat
 
-1. Jakelu: vain oma käyttö, ModDB-julkaisu vai Crowdin (suositus: modi ensin, Crowdin perään).
+1. Jakelu: ratkaistu, vain oma käyttö (ei Crowdinia, ei ModDB:tä).
 2. Pelissä varmistettavaa: ohittaako modin `game/lang/fi.json` pelin oman arvon, ja voiko kielen näyttönimen ("Viimeistely") korjata modilla (se tulee `languages.json`:sta, ei lang-avaimesta).
 3. Lisenssi: pelin tekstien käännösmodit ovat vakiintunut käytäntö (esim. BetterTranslations), mutta ModDB:hen julkaistaessa kuvaukseen kannattaa kirjoittaa, että kyse on epävirallisesta käännöksestä.
