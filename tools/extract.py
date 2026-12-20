@@ -24,7 +24,7 @@ def game_report() -> dict:
     ours = vl.our_lang("game")
     fi = {**base_fi, **ours}
 
-    missing = {k: v for k, v in en.items() if not str(fi.get(k, "")).strip()}
+    missing = {k: v for k, v in en.items() if str(v).strip() and not str(fi.get(k, "")).strip()}
     same = {k: v for k, v in en.items() if k in fi and fi[k] == v and k not in ours}
     obsolete_base = sorted(set(base_fi) - set(en))
     unknown_ours = sorted(set(ours) - set(en))

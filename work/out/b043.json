@@ -1,0 +1,17 @@
+{
+ "waterwheel-suitable-power-source-blocks-nearby-blockamount": "Sopivia voimanlähdekuutioita lähellä: {0}",
+ "waterwheel-construction-step-with-stage-current-and-total": "Rakennusvaihe: {0}/{1}",
+ "cost-gear-amount": "Hinta: {0} ratasta",
+ "wearable-protection-from-rain": "Suoja sateelta: {0} %",
+ "Mortally wounded, alive for {0} ingame minutes.": "Kuolettavasti haavoittunut, elossa vielä {0} pelin minuuttia.",
+ "required-saddlebreak-amount-every-day-amount-to-fully-tame": "Täysin kesyttämiseen tarvitaan {0} satulaan totuttamista {1} päivän välein.",
+ "forge-fuel": "Ahjon polttoaine: {0}",
+ "forge-fuel-for-hour-amount": "Polttoainetta {0:0.##} tunniksi",
+ "successfully-executed-commands-on-playeramount-and-total-playeramount": "Komennot suoritettiin onnistuneesti {0}/{1} pelaajalle",
+ "throwable-damage-and-damagetype-when-thrown": "{0} {1} vahinkoa heitettäessä",
+ "insectconfig-type-and-current-state": "{0}: tällä hetkellä {1}",
+ "insectconfig-type-and-changed-to-state": "{0}: nyt {1}",
+ "ingame-minutes-left-for-player-revival": "{0} pelin minuuttia jäljellä pelaajan elvyttämiseen",
+ "Ok, allow traverse everyone is now {0}": "Ok, kaikkien kulkuoikeus on nyt {0}",
+ "confirm-run-command": "Haluatko varmasti yrittää suorittaa tämän komennon?\n\n\t{0}"
+}

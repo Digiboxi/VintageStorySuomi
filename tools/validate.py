@@ -89,6 +89,8 @@ def check(key: str, en: str | None, fi) -> tuple[list[str], list[str]]:
     if not isinstance(fi, str):
         return [f"arvo ei ole merkkijono ({type(fi).__name__})"], []
     if not fi.strip():
+        if isinstance(en, str) and not en.strip():
+            return [], []  # englanniksikin tyhjä
         return ["tyhjä arvo"], []
     if en is None:
         return [], ["avainta ei ole en.json:ssa"]

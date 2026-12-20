@@ -1,4 +1,6 @@
 dist/
 work/reports/
+work/batches/
+work/termbase.tsv
 __pycache__/
 *.pyc
