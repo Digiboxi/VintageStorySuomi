@@ -124,7 +124,7 @@
  "Download mods": "Lataa modit",
  "Attempting to download {0} mods...": "Yritetään ladata modeja: {0}...",
  "Attempting to download {0}/{1} mods...": "Yritetään ladata modeja: {0}/{1}...",
- "Unable to download some mods from the mod database. You'll have to manually install {0} mods. Sorry!": "Joitakin modeja ei voitu ladata modikannasta. Sinun on asennettava käsin seuraava määrä modeja: {0}. Pahoittelut!",
+ "Unable to download some mods from the mod database. You'll have to manually install {0} mods. Sorry!": "Joitakin modeja ei voitu ladata moditietokannasta. Sinun on asennettava käsin seuraava määrä modeja: {0}. Pahoittelut!",
  "All mods downloaded, ready to join this server!": "Kaikki modit ladattu, voit liittyä palvelimelle!",
  "Browse Online Mods": "Selaa verkon modeja",
  "All mods from the VS Mod DB (work in progress)": "Kaikki VS Mod DB:n modit (keskeneräinen)",

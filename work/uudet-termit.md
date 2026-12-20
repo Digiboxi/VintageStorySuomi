@@ -3,9 +3,9 @@
 ## b020–b022
 - Ruoka: pot pie → patapiirakka, num-num pie → num-num-piirakka, empty pie crust → tyhjä piirakkapohja, churn → kirnu, crank → kampi, residue-covered → karstainen, oil lamp → öljylamppu, crock → ruukku, earthy brown/orange → maanruskea/maanoranssi, "ceramic … of {0}" → "… ({0})"
 - Puut ja muotit: cutting → pistokas, branch → oksa, mature/young stem → täysikasvuisen/nuoren … runko, falx blade mold → falxin terän muotti, helve hammer mold → hamarimuotti, ingot mold → harkkomuotti
-- Muut: blade (työkalu) → teräase, carburization → hiiletys, stone coffin → kiviarkku, returning point → paluupiste, mod hub → modikeskus, mod database → modien tietokanta, vertexeater → verteksinsyöjä, "with {0}" → "jossa on {0}"
-- Sienet: devil's bolete → piruntatti, witch's hat → mustuvavahakas, liberty cap → suippumadonlakki, honey mushroom → mesisieni, funeral bell → myrkkynahikas, white oyster → osterivinokas, shiitake → siitake, deer ear → ruskolahokas, tapir's liver → maksakääpä, pink bonnet → ruusuhiippo
-- EPÄVARMAT sienet: jack o'lantern → lyhtysieni, gold cap → kultalakki, wavy cap → aaltomadonlakki, blue meanie → sinihapsukka, laughing Jim → naurusieni, fool's conecap → narrinlakki, sickener → kirpeähapero, pink oyster → ruusuosterivinokas
+- Muut: blade (työkalu) → teräase, carburization → hiiletys, stone coffin → kiviarkku, returning point → paluupiste, mod hub → modikeskus, mod database → moditietokanta (korjattu), vertexeater → verteksinsyöjä, "with {0}" → "jossa on {0}"
+- Sienet: devil's bolete → piruntatti, witch's hat → mustuvavahakas, liberty cap → suippumadonlakki, honey mushroom → mesisieni, white oyster → osterivinokas, shiitake → siitake, deer ear → ruskolahokas, pink bonnet → ruusuhiippo
+- EPÄVARMAT sienet: jack o'lantern → lyhtysieni, gold cap → kultalakki, wavy cap → aaltomadonlakki, blue meanie → sinihapsukka, laughing Jim → naurusieni, fool's conecap → narrinlakki
 
 ## b017–b019
 - Lazaret → Lasaretti, lazar house → spitaalitalo, Diet of Kings → Kuninkaiden valtiopäivät, Blackguard Map → Öykkärien kartta, Forlorn Hope → Hylätty Toivo (b006: "Hylätyn toivon lippu")

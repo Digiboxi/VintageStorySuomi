@@ -64,7 +64,7 @@ Uusissa käännöksissä noudatetaan näitä sääntöjä:
 | clutter / lore / journal / tapestry | romu / tarina / päiväkirja / ryijy | |
 | world / seed (maailman) | maailma / siemenluku | |
 | server / singleplayer / multiplayer | palvelin / yksinpeli / moninpeli | |
-| mod / mod manager | modi / modien hallinta | |
+| mod / mod manager / mod database | modi / modien hallinta / moditietokanta | |
 | spoiled / rot | pilaantunut / mätä | |
 | prospecting | malminetsintä | |
 | smelting / smithing / casting | sulatus / takominen / valaminen | |
@@ -97,6 +97,11 @@ Kun termiä ei löydy tästä, katsotaan erän `examples`-kentän vanhoja kään
 |---|---|
 | devil's bolete | piruntatti |
 | lobster (sieni) | hummerisieni |
+| funeral bell (Galerina marginata) | myrkkynääpikkä (laji.fi) |
+| sickener (Russula emetica) | tulipunahapero (laji.fi) |
+| tapir's liver (Fistulina hepatica) | häränkieli (laji.fi) |
+| pink oyster (Pleurotus djamor) | vaaleanpunainen osterivinokas (ei vakiintunutta nimeä, kuvaileva) |
+| wavy cap (Psilocybe cyanescens) | aaltomadonlakki (ei vakiintunutta nimeä; suku = madonlakit) |
 
 ### Kierroksella 1 vakiintuneet (sitovat kierrokselle 2)
 
