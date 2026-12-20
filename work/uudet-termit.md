@@ -136,3 +136,24 @@
 - wildcraftfruit-009…012 (1 200 tekstiä): trellis → säleikkö (tyylit Ruudukko, Tikkaat, Ristikko, Veranta, Lehvä, Sekamelska, Riimu, Ikkunat, Zen, Siksak), tincture → tinktuura, vinegar → etikka, heath wine → kanervaviini; nokkospuun juomat "nokkospuunmarja-"
   - EPÄVARMAT: punalehtinen kirsikkaluumupuu, jakkipuu
   - YHTENÄISTETTÄVÄ: scion varte/vartte (oikein: varte), chacha -chacha/tšatša, nut bar patukka/pähkinäpatukka, pomace wine puristemassaviini/puristeviini
+
+## ChatGPT-ehdotukset, kierros 2 (2026-12-20)
+- HYVÄKSYTTY: corroded → syöpynyt (metallikuutiot, rattaan kuvaus), shield boss → kilvenkupura (oli kilvenkupu)
+- Jo ennestään kunnossa: pristine (Koskematon), leveret (Jäniksenpoikanen), pink oyster, tapir's liver, funeral bell, sickener, head mount -yhtenäistys
+- HYLÄTTY samoin perustein kuin ennen: blade, earthy brown, mature/young stem, helve hammer mold, wavy cap (myrkkymadonlakki ei varmistu lähteistä)
+- HYLÄTTY, uudet perustelut:
+  - purple emperor: häiveperhonen = Apatura iris; keisarinviitta on Argynnis paphia
+  - landcover: maailma-asetus maan ja meren suhteesta, ei maanpeite
+  - boiler: tislaimen keitin (blockdesc "Required to distill liquids")
+  - entity: pelaajalle näkyvä "olento" (äänentaso, HUD); entiteetti on ohjelmointitermi
+  - Farsighted: negatiivinen piirre (lähitaisteluvahinko −15 %) = hyperopia, suomeksi pitkänäköisyys
+  - Heavyhanded: keruusaaliit pienenevät → kömpelökätinen; Civil: keruusaalis −10 % → sivistynyt (kaupunkilainen), ei kohtelias
+  - Ravenous (nälkä +30 %) → Ahmatti; Improviser/Mender pidetään substantiiveina kuten muut piirteet (Jousiseppä, Näpistelijä)
+  - construction site → rakennuspaikka; ceramic shingle roof → tiilikatto (= kattotiilistä tehty katto); roof top → katon yläosa; rammed earth → juntattu maa (vakiintunut savirakentamisen termi); straw roof → irto-olkikatto (erottaa thatch = olkikatto)
+  - grating: en "Refractory brick grating", tiili kuuluu nimeen; linkage: kaksi eri esinettä (kytkentätanko, kytkentäkampi), ei vinoviivaa
+  - oiled hide → rasvattu vuota (pelissä vuota käsitellään rasvalla); night vision → yönäkö (vakiintunut); air brush → ruisku; release retracted → vedetty pois
+  - wimple → kaulahuntu (vakiintunut pukuhistorian termi); hose → sukkahousut (yhtenäiset keskiaikaiset sukkahousut, narrin sukkahousut); surcoat → päällysmekko (Viettelijättären)
+  - oxidation layer → hapettumakerros; crock → ruukku; cementation furnace → sementointiuuni (historiallinen prosessinimi)
+  - sea bream → hammasahven (Sparidae = hammasahvenet); pollock → alaskanseiti (avain pollock-alaska); shad → pilkkusilli (Alosa); white admiral → kuusamaperhonen
+  - jack o'lantern → lyhtysieni: Omphalotus-lajille ei löytynyt suomenkielistä nimeä
+  - aqua vitae → akvaviitti (nimi on johdettu aqua vitaesta)

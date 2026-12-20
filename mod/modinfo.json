@@ -4,7 +4,7 @@
 	"modid": "suomikaannos",
 	"name": "Suomenkielinen käännös",
 	"description": "Täydentää ja korjaa Vintage Storyn suomenkielistä käännöstä. Epävirallinen.",
-	"version": "0.4.0",
+	"version": "0.4.1",
 	"side": "Client",
 	"requiredOnClient": false,
 	"requiredOnServer": false,
