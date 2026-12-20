@@ -1,0 +1,4 @@
+dist/
+work/reports/
+__pycache__/
+*.pyc
