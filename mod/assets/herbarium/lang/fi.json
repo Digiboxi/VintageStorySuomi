@@ -1,0 +1,22 @@
+{
+	"blockhelp-berrybush-clip": "Leikkaa oksa",
+	"game:berrybush-too-cold": "Liian kylmä kukkimaan tai kantamaan hedelmää",
+	"game:berrybush-too-hot": "Liian kuuma kukkimaan tai kantamaan hedelmää",
+	"game:clipping-too-cold": "Liian kylmä kasvamaan",
+	"game:clipping-too-hot": "Liian kuuma kasvamaan",
+	"game:berrybush-shed-xdays": "Tuoreita marjoja noin {0} päivää",
+	"game:berrybush-shed-1day": "Tuoreita marjoja alle päivän",
+	"game:berrybush-sprouting-xdays": "Kasvattaa uusia versoja {0} päivän päästä",
+	"game:berrybush-sprouting-1day": "Kasvattaa uusia versoja alle päivän päästä",
+	"game:berrybush-clipping-growth-xdays": "Karsitut oksat kasvavat takaisin {0} päivän päästä",
+	"game:berrybush-clipping-growth-1day": "Karsitut oksat kasvavat takaisin alle päivän päästä",
+	"game:fruitingvine-sprouting-nosupport": "Ei voi kasvaa korkeammaksi ilman kunnollista tukea",
+	"game:placefailure-berrybushclipping": "Pistokas on istutettava maahan tai vartettava sopivaan perusrunkoon",
+	"game:placefailure-berrybushclipping-vinemix": "Pensaan pistokkaita ei voi vartettaa köynnöksiin",
+	"game:placefailure-berrybushclipping-nottallbush": "Tämä pensas ei kelpaa perusrungoksi",
+	"game:placefailure-berrybushclipping-tootall": "Tämä pensas on liian korkea vartettavaksi",
+	"game:placefailure-fruitvineclipping": "Pistokas on istutettava maahan tai vartettava sopivaan perusrunkoon",
+	"game:placefailure-fruitvineclipping-bushmix": "Köynnöksen pistokkaita ei voi vartettaa pensaisiin",
+	"game:placefailure-fruitvineclipping-nosupport": "Köynnöksen pistokkaita ei voi vartettaa ilman kunnollista tukea",
+	"game:placefailure-fruitvineclipping-tootall": "Tämä köynnös on liian pitkä vartettavaksi"
+}

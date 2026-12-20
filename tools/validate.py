@@ -136,13 +136,7 @@ def check(key: str, en: str | None, fi) -> tuple[list[str], list[str]]:
 
 
 def reference_en(domain: str) -> dict[str, str]:
-    en = vl.game_lang("en") if domain == "game" else {}
-    for z in vl.mod_zips():
-        try:
-            en = {**vl.read_zip_langs(z, quiet=True).get(domain, {}).get("en", {}), **en}
-        except Exception:
-            pass
-    return en
+    return vl.domain_en(domain)
 
 
 def main() -> int:

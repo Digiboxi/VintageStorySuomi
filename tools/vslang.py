@@ -110,3 +110,59 @@ def prefix_of(key: str) -> str:
     if ":" in key:
         key = key.split(":", 1)[1]
     return re.split(r"[-.]", key, maxsplit=1)[0] or key
+
+
+OWN_MODID = "suomikaannos"
+
+
+def _version_key(v: str) -> tuple:
+    return tuple(int(x) for x in re.findall(r"\d+", v or "0"))
+
+
+def installed_mods() -> list[tuple[str, str, Path]]:
+    """Asennetut modit (modid, versio, zip), kustakin modid:stä vain uusin versio, ilman tätä modia."""
+    best: dict[str, tuple[str, Path]] = {}
+    for z in mod_zips():
+        try:
+            with zipfile.ZipFile(z) as zz:
+                names = [n for n in zz.namelist() if n.lower() == "modinfo.json"]
+                info = parse_lang(zz.read(names[0]).decode("utf-8-sig")) if names else {}
+        except Exception:
+            info = {}
+        info = {k.lower(): v for k, v in info.items()}
+        modid = str(info.get("modid") or z.stem).lower()
+        version = str(info.get("version") or "0")
+        if modid == OWN_MODID:
+            continue
+        if modid not in best or _version_key(version) > _version_key(best[modid][0]):
+            best[modid] = (version, z)
+    return sorted((m, v, z) for m, (v, z) in best.items())
+
+
+_MOD_LANG_CACHE: dict | None = None
+
+
+def mods_lang(code: str) -> dict[str, dict[str, str]]:
+    """{domain: {avain: arvo}} kaikista asennetuista modeista (uusimmat versiot) annetulla kielellä."""
+    global _MOD_LANG_CACHE
+    if _MOD_LANG_CACHE is None:
+        _MOD_LANG_CACHE = {}
+        for _, _, z in installed_mods():
+            try:
+                for domain, codes in read_zip_langs(z, quiet=True).items():
+                    for c, data in codes.items():
+                        _MOD_LANG_CACHE.setdefault(c, {}).setdefault(domain, {}).update(data)
+            except Exception:
+                pass
+    return _MOD_LANG_CACHE.get(code, {})
+
+
+def domain_en(domain: str) -> dict[str, str]:
+    """Englanninkielinen vertailu domainille: pelin en.json (game) + modien en.json-tiedostot."""
+    mod_en = mods_lang("en").get(domain, {})
+    if domain != "game":
+        return dict(mod_en)
+    en = game_lang("en")  # pelin järjestys ensin, sitten modien lisäämät game-avaimet
+    for k, v in mod_en.items():
+        en.setdefault(k, v)
+    return en

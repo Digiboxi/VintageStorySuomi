@@ -1,0 +1,990 @@
+{
+ "huckleberry": {
+  "en": "Mountain huckleberry",
+  "key": "wildcraftfruit:item-fruit-huckleberry"
+ },
+ "snowberry": {
+  "en": "Snowberry",
+  "key": "wildcraftfruit:item-fruit-snowberry"
+ },
+ "dogrose": {
+  "en": "Dogrose hips",
+  "key": "wildcraftfruit:item-fruit-dogrose"
+ },
+ "elderberry": {
+  "en": "Dwarf elderberry",
+  "key": "wildcraftfruit:item-fruit-elderberry"
+ },
+ "gooseberry": {
+  "en": "Gooseberry",
+  "key": "wildcraftfruit:item-fruit-gooseberry"
+ },
+ "honeysuckle": {
+  "en": "Blue honeysuckle",
+  "key": "wildcraftfruit:item-fruit-honeysuckle"
+ },
+ "blueraspberry": {
+  "en": "Blue raspberry",
+  "key": "wildcraftfruit:item-fruit-blueraspberry"
+ },
+ "wolfberry": {
+  "en": "Mezereon berry",
+  "key": "wildcraftfruit:item-fruit-wolfberry"
+ },
+ "husktomato": {
+  "en": "Paper lantern berry",
+  "key": "wildcraftfruit:item-fruit-husktomato"
+ },
+ "crowberry": {
+  "en": "Crowberry",
+  "key": "wildcraftfruit:item-fruit-crowberry"
+ },
+ "bunchberry": {
+  "en": "Bunchberry",
+  "key": "wildcraftfruit:item-fruit-bunchberry"
+ },
+ "spindle": {
+  "en": "Spindle",
+  "key": "wildcraftfruit:item-fruit-spindle"
+ },
+ "apricot": {
+  "en": "Apricot",
+  "key": "wildcraftfruit:item-fruit-apricot"
+ },
+ "citron": {
+  "en": "Citron",
+  "key": "wildcraftfruit:item-fruit-citron"
+ },
+ "cocoa": {
+  "en": "Cocoa pod",
+  "key": "wildcraftfruit:item-fruit-cocoa"
+ },
+ "fig": {
+  "en": "Fig",
+  "key": "wildcraftfruit:item-fruit-fig"
+ },
+ "hawthorn": {
+  "en": "Hawthorn",
+  "key": "wildcraftfruit:item-fruit-hawthorn"
+ },
+ "purpleplum": {
+  "en": "Purple plum",
+  "key": "wildcraftfruit:item-fruit-purpleplum"
+ },
+ "quince": {
+  "en": "Quince",
+  "key": "wildcraftfruit:item-fruit-quince"
+ },
+ "pomelo": {
+  "en": "Pomelo",
+  "key": "wildcraftfruit:item-fruit-pomelo"
+ },
+ "feijoa": {
+  "en": "Feijoa",
+  "key": "wildcraftfruit:item-fruit-feijoa"
+ },
+ "cherryplum": {
+  "en": "Yellow cherryplum",
+  "key": "wildcraftfruit:item-fruit-cherryplum"
+ },
+ "jujube": {
+  "en": "Jujube",
+  "key": "wildcraftfruit:item-fruit-jujube"
+ },
+ "sallowthorn": {
+  "en": "Seaberry",
+  "key": "wildcraftfruit:item-fruit-sallowthorn"
+ },
+ "falseorange": {
+  "en": "False orange",
+  "key": "wildcraftfruit:item-fruit-falseorange"
+ },
+ "loquat": {
+  "en": "Loquat",
+  "key": "wildcraftfruit:item-fruit-loquat"
+ },
+ "guajava": {
+  "en": "Guajava",
+  "key": "wildcraftfruit:item-fruit-guajava"
+ },
+ "ugni": {
+  "en": "Ungi berry",
+  "key": "wildcraftfruit:item-fruit-ugni"
+ },
+ "sumac": {
+  "en": "Sumac",
+  "key": "wildcraftfruit:item-dryfruit-sumac"
+ },
+ "juniper": {
+  "en": "Juniper berry",
+  "key": "wildcraftfruit:item-dryfruit-juniper"
+ },
+ "lingonberry": {
+  "en": "Lingonberry",
+  "key": "wildcraftfruit:item-fruit-lingonberry"
+ },
+ "knyazberry": {
+  "en": "Knyazberry",
+  "key": "wildcraftfruit:item-fruit-knyazberry"
+ },
+ "pokeberry": {
+  "en": "Pokeberry",
+  "key": "wildcraftfruit:item-fruit-pokeberry"
+ },
+ "turkscap": {
+  "en": "Turk's cap apple",
+  "key": "wildcraftfruit:item-fruit-turkscap"
+ },
+ "fractureberry": {
+  "en": "Fractureberry",
+  "key": "wildcraftfruit:item-fruit-fractureberry"
+ },
+ "kumquat": {
+  "en": "Kumquat",
+  "key": "wildcraftfruit:item-fruit-kumquat"
+ },
+ "cashewapple": {
+  "en": "Cashew apple",
+  "key": "wildcraftfruit:item-fruit-cashewapple"
+ },
+ "cashewnut": {
+  "en": "Cashew nuts",
+  "key": "wildcraftfruit:item-nut-cashewnut"
+ },
+ "almond": {
+  "en": "Almonds",
+  "key": "wildcraftfruit:item-nut-almond"
+ },
+ "hazelnut": {
+  "en": "Hazelnuts",
+  "key": "wildcraftfruit:item-nut-hazelnut"
+ },
+ "chestnut": {
+  "en": "Chestnuts",
+  "key": "wildcraftfruit:item-nut-chestnut"
+ },
+ "commonhackberry": {
+  "en": "Common hackberry",
+  "key": "wildcraftfruit:item-dryfruit-commonhackberry"
+ },
+ "sugarhackberry": {
+  "en": "Sugar hackberry",
+  "key": "wildcraftfruit:item-dryfruit-sugarhackberry"
+ },
+ "deserthackberry": {
+  "en": "Desert hackberry",
+  "key": "wildcraftfruit:item-dryfruit-deserthackberry"
+ },
+ "macadamia": {
+  "en": "Macadamia nuts",
+  "key": "wildcraftfruit:item-nut-macadamia"
+ },
+ "macadamiashelled": {
+  "en": "Shelled macadamia nuts",
+  "key": "wildcraftfruit:item-nut-macadamiashelled"
+ },
+ "dwarfpinecone": {
+  "en": "Dwarf pine cone",
+  "key": "wildcraftfruit:item-nut-dwarfpinecone"
+ },
+ "pinenut": {
+  "en": "Stone pine nuts",
+  "key": "wildcraftfruit:item-nut-pinenut"
+ },
+ "rowanberry": {
+  "en": "Rowanberry",
+  "key": "wildcraftfruit:item-fruit-rowanberry"
+ },
+ "blacknightshade": {
+  "en": "Black nightshade",
+  "key": "wildcraftfruit:item-fruit-blacknightshade"
+ },
+ "bitternightshade": {
+  "en": "Bitter nightshade",
+  "key": "wildcraftfruit:item-fruit-bitternightshade"
+ },
+ "naranjilla": {
+  "en": "Naranjilla",
+  "key": "wildcraftfruit:item-fruit-naranjilla"
+ },
+ "crowseye": {
+  "en": "Crow's eye",
+  "key": "wildcraftfruit:item-fruit-crowseye"
+ },
+ "falsestrawberry": {
+  "en": "False strawberry",
+  "key": "wildcraftfruit:item-fruit-falsestrawberry"
+ },
+ "numnum": {
+  "en": "Num-num berry",
+  "key": "wildcraftfruit:item-fruit-numnum"
+ },
+ "pricklyheath": {
+  "en": "Prickly heath berry",
+  "key": "wildcraftfruit:item-fruit-pricklyheath"
+ },
+ "pistachioberry": {
+  "en": "Pistachio berry",
+  "key": "wildcraftfruit:item-dryfruit-pistachioberry"
+ },
+ "pistachionut": {
+  "en": "Pistachio nuts",
+  "key": "wildcraftfruit:item-nut-pistachionut"
+ },
+ "chestnutbaked": {
+  "en": "Roasted chestnuts",
+  "key": "wildcraftfruit:item-nut-chestnutbaked"
+ },
+ "acorn": {
+  "en": "White acorns",
+  "key": "wildcraftfruit:item-nut-acorn"
+ },
+ "acornshelled": {
+  "en": "Crushed white acorns",
+  "key": "wildcraftfruit:item-nut-acornshelled"
+ },
+ "acornleached": {
+  "en": "Leached acorns",
+  "key": "wildcraftfruit:item-nut-acornleached"
+ },
+ "avocado": {
+  "en": "Black avocado",
+  "key": "wildcraftfruit:item-vegetable-avocado"
+ },
+ "peanut": {
+  "en": "Ground peanuts",
+  "key": "wildcraftfruit:item-groundnut-peanut"
+ },
+ "bluequandong": {
+  "en": "Blue quandong",
+  "key": "wildcraftfruit:item-dryfruit-bluequandong"
+ },
+ "pandan": {
+  "en": "Hala fruit",
+  "key": "wildcraftfruit:item-dryfruit-pandan"
+ },
+ "pandanbits": {
+  "en": "Hala segments",
+  "key": "wildcraftfruit:item-fruit-pandanbits"
+ },
+ "silvernettle": {
+  "en": "Silver nettle berry",
+  "key": "wildcraftfruit:item-fruit-silvernettle"
+ },
+ "engkala": {
+  "en": "Engkala",
+  "key": "wildcraftfruit:item-fruit-engkala"
+ },
+ "coralbead": {
+  "en": "Coral bead berry",
+  "key": "wildcraftfruit:item-fruit-coralbead"
+ },
+ "kawakawa": {
+  "en": "Kawakawa berry",
+  "key": "wildcraftfruit:item-fruit-kawakawa"
+ },
+ "flaxlily": {
+  "en": "Flax lily berry",
+  "key": "wildcraftfruit:item-fruit-flaxlily"
+ },
+ "bushlawyer": {
+  "en": "Bush lawyer berry",
+  "key": "wildcraftfruit:item-fruit-bushlawyer"
+ },
+ "pumpkinseed": {
+  "en": "Pumpkin seeds",
+  "key": "wildcraftfruit:item-nut-pumpkinseed"
+ },
+ "breadnut": {
+  "en": "Breadfruit seeds",
+  "key": "wildcraftfruit:item-nut-breadnut"
+ },
+ "breadnutbaked": {
+  "en": "Baked breadfruit seeds",
+  "key": "wildcraftfruit:item-nut-breadnutbaked"
+ },
+ "cherrypit": {
+  "en": "Cherry pits",
+  "key": "wildcraftfruit:item-nut-cherrypit"
+ },
+ "apricotpit": {
+  "en": "Apricot pits",
+  "key": "wildcraftfruit:item-nut-apricotpit"
+ },
+ "cashewwhole": {
+  "en": "Whole cashew",
+  "key": "wildcraftfruit:item-fruit-cashewwhole"
+ },
+ "pittedcherry": {
+  "en": "Pitted cherry",
+  "key": "wildcraftfruit:item-fruit-pittedcherry"
+ },
+ "pittedapricot": {
+  "en": "Pitted apricot",
+  "key": "wildcraftfruit:item-fruit-pittedapricot"
+ },
+ "pittedbreadfruit": {
+  "en": "Pitted breadfruit",
+  "key": "wildcraftfruit:item-fruit-pittedbreadfruit"
+ },
+ "gardenstrawberry": {
+  "en": "Strawberry",
+  "key": "wildcraftfruit:item-fruit-gardenstrawberry"
+ },
+ "roseapple": {
+  "en": "Wax jambu",
+  "key": "wildcraftfruit:item-fruit-roseapple"
+ },
+ "blacknightshadeunripe": {
+  "en": "Black nightshade",
+  "key": "wildcraftfruit:item-fruit-blacknightshadeunripe"
+ },
+ "lemonaspen": {
+  "en": "Lemon aspen berry",
+  "key": "wildcraftfruit:item-fruit-lemonaspen"
+ },
+ "redquandong": {
+  "en": "Red quandong",
+  "key": "wildcraftfruit:item-fruit-redquandong"
+ },
+ "illawarra": {
+  "en": "Illawarra plum",
+  "key": "wildcraftfruit:item-fruit-illawarra"
+ },
+ "beachalmondwhole": {
+  "en": "Beach almond fruit",
+  "key": "wildcraftfruit:item-fruit-beachalmondwhole"
+ },
+ "pittedbeachalmond": {
+  "en": "Beach almond flesh",
+  "key": "wildcraftfruit:item-fruit-pittedbeachalmond"
+ },
+ "beachalmond": {
+  "en": "Beach almonds",
+  "key": "wildcraftfruit:item-nut-beachalmond"
+ },
+ "chinaberry": {
+  "en": "Chinaberry",
+  "key": "wildcraftfruit:item-fruit-chinaberry"
+ },
+ "pittedchinaberry": {
+  "en": "Pitted chinaberry",
+  "key": "wildcraftfruit:item-fruit-pittedchinaberry"
+ },
+ "bunyacone": {
+  "en": "Bunya cone",
+  "key": "wildcraftfruit:item-nut-bunyacone"
+ },
+ "bunya": {
+  "en": "Bunya nuts",
+  "key": "wildcraftfruit:item-nut-bunya"
+ },
+ "lillypillypink": {
+  "en": "Pink lilly pilly",
+  "key": "wildcraftfruit:item-fruit-lillypillypink"
+ },
+ "lillypillyblue": {
+  "en": "Blue lilly pilly",
+  "key": "wildcraftfruit:item-fruit-lillypillyblue"
+ },
+ "lillypillywhite": {
+  "en": "White lilly pilly",
+  "key": "wildcraftfruit:item-fruit-lillypillywhite"
+ },
+ "honeypots": {
+  "en": "Honey-pots berry",
+  "key": "wildcraftfruit:item-fruit-honeypots"
+ },
+ "creepingpine": {
+  "en": "Pine strawberry",
+  "key": "wildcraftfruit:item-fruit-creepingpine"
+ },
+ "achacha": {
+  "en": "Achacha",
+  "key": "wildcraftfruit:item-fruit-achacha"
+ },
+ "seamango": {
+  "en": "Sea mango",
+  "key": "wildcraftfruit:item-fruit-seamango"
+ },
+ "fingerlime": {
+  "en": "Finger lime",
+  "key": "wildcraftfruit:item-fruit-fingerlime"
+ },
+ "midyimberry": {
+  "en": "Midyim berry",
+  "key": "wildcraftfruit:item-fruit-midyimberry"
+ },
+ "munthari": {
+  "en": "Munthari",
+  "key": "wildcraftfruit:item-fruit-munthari"
+ },
+ "bluetongue": {
+  "en": "Blue tongue berry",
+  "key": "wildcraftfruit:item-fruit-bluetongue"
+ },
+ "oldmansaltbush": {
+  "en": "Oldman saltbush seeds",
+  "key": "wildcraftfruit:item-nut-oldmansaltbush"
+ },
+ "rubysaltbush": {
+  "en": "Ruby saltbush berry",
+  "key": "wildcraftfruit:item-fruit-rubysaltbush"
+ },
+ "cheeseberry": {
+  "en": "Cheeseberry",
+  "key": "wildcraftfruit:item-fruit-cheeseberry"
+ },
+ "pineheath": {
+  "en": "Pine heath berry",
+  "key": "wildcraftfruit:item-fruit-pineheath"
+ },
+ "lemon": {
+  "en": "Lemon",
+  "key": "wildcraftfruit:item-fruit-lemon"
+ },
+ "hackberrypit": {
+  "en": "Hackberry nutlets",
+  "key": "wildcraftfruit:item-nut-hackberrypit"
+ },
+ "pilo": {
+  "en": "Pilo berry",
+  "key": "wildcraftfruit:item-fruit-pilo"
+ },
+ "mingimingi": {
+  "en": "Mingimingi berry",
+  "key": "wildcraftfruit:item-fruit-mingimingi"
+ },
+ "kakaha": {
+  "en": "Kakaha berry",
+  "key": "wildcraftfruit:item-fruit-kakaha"
+ },
+ "marita": {
+  "en": "Marita fruit",
+  "key": "wildcraftfruit:item-dryfruit-marita"
+ },
+ "maritabits": {
+  "en": "Marita pieces",
+  "key": "wildcraftfruit:item-vegetable-maritabits"
+ },
+ "foxgrape": {
+  "en": "Fox grape",
+  "key": "wildcraftfruit:item-fruit-foxgrape"
+ },
+ "redgrape": {
+  "en": "Red grape",
+  "key": "wildcraftfruit:item-fruit-redgrape"
+ },
+ "blackgrape": {
+  "en": "Black grape",
+  "key": "wildcraftfruit:item-fruit-blackgrape"
+ },
+ "whitegrape": {
+  "en": "Green grape",
+  "key": "wildcraftfruit:item-fruit-whitegrape"
+ },
+ "virgingrape": {
+  "en": "Virgin grape",
+  "key": "wildcraftfruit:item-fruit-virgingrape"
+ },
+ "watermelon": {
+  "en": "Watermelon slice",
+  "key": "wildcraftfruit:item-fruit-watermelon"
+ },
+ "muskmelon": {
+  "en": "Musk melon slice",
+  "key": "wildcraftfruit:item-fruit-muskmelon"
+ },
+ "mirzamelon": {
+  "en": "Mirza melon slice",
+  "key": "wildcraftfruit:item-fruit-mirzamelon"
+ },
+ "kolkhoznitsa": {
+  "en": "Kolkhoznitsa melon slice",
+  "key": "wildcraftfruit:item-fruit-kolkhoznitsa"
+ },
+ "blackelder": {
+  "en": "Black elderberry",
+  "key": "wildcraftfruit:item-fruit-blackelder"
+ },
+ "cucumber": {
+  "en": "Cucumber",
+  "key": "wildcraftfruit:item-vegetable-cucumber"
+ },
+ "ivy": {
+  "en": "Ivy berry",
+  "key": "wildcraftfruit:item-fruit-ivy"
+ },
+ "bryony": {
+  "en": "Bryony berry",
+  "key": "wildcraftfruit:item-fruit-bryony"
+ },
+ "kiwi": {
+  "en": "Kiwi",
+  "key": "wildcraftfruit:item-fruit-kiwi"
+ },
+ "passionfruit": {
+  "en": "Passionfruit",
+  "key": "wildcraftfruit:item-fruit-passionfruit"
+ },
+ "caperberry": {
+  "en": "Caperberry",
+  "key": "wildcraftfruit:item-fruit-caperberry"
+ },
+ "hairyappleberry": {
+  "en": "Hairy appleberry",
+  "key": "wildcraftfruit:item-fruit-hairyappleberry"
+ },
+ "purpleappleberry": {
+  "en": "Purple appleberry",
+  "key": "wildcraftfruit:item-fruit-purpleappleberry"
+ },
+ "nectarine": {
+  "en": "Nectarine",
+  "key": "wildcraftfruit:item-fruit-nectarine"
+ },
+ "damsonplum": {
+  "en": "Damson plum",
+  "key": "wildcraftfruit:item-fruit-damsonplum"
+ },
+ "redplum": {
+  "en": "Red plum",
+  "key": "wildcraftfruit:item-fruit-redplum"
+ },
+ "redcherryplum": {
+  "en": "Red cherryplum",
+  "key": "wildcraftfruit:item-fruit-redcherryplum"
+ },
+ "mazzard": {
+  "en": "Mazzard",
+  "key": "wildcraftfruit:item-fruit-mazzard"
+ },
+ "pittedmazzard": {
+  "en": "Pitted mazzard",
+  "key": "wildcraftfruit:item-fruit-pittedmazzard"
+ },
+ "bearnut": {
+  "en": "Bearnuts",
+  "key": "wildcraftfruit:item-nut-bearnut"
+ },
+ "pinecone": {
+  "en": "Stone pine cone",
+  "key": "wildcraftfruit:item-nut-pinecone"
+ },
+ "dwarfpinenut": {
+  "en": "Dwarf pine nuts",
+  "key": "wildcraftfruit:item-nut-dwarfpinenut"
+ },
+ "cedarcone": {
+  "en": "Cedar pine cone",
+  "key": "wildcraftfruit:item-nut-cedarcone"
+ },
+ "cedarnut": {
+  "en": "Cedar pine nuts",
+  "key": "wildcraftfruit:item-nut-cedarnut"
+ },
+ "greengage": {
+  "en": "Greengage",
+  "key": "wildcraftfruit:item-fruit-greengage"
+ },
+ "sloe": {
+  "en": "Sloe",
+  "key": "wildcraftfruit:item-fruit-sloe"
+ },
+ "wani": {
+  "en": "Wani",
+  "key": "wildcraftfruit:item-fruit-wani"
+ },
+ "burgundyapple": {
+  "en": "Burgundy apple",
+  "key": "wildcraftfruit:item-fruit-burgundyapple"
+ },
+ "wildapple": {
+  "en": "Wild apple",
+  "key": "wildcraftfruit:item-fruit-wildapple"
+ },
+ "bilberry": {
+  "en": "Bilberry",
+  "key": "wildcraftfruit:item-fruit-bilberry"
+ },
+ "jackfruit": {
+  "en": "Jackfruit",
+  "key": "wildcraftfruit:item-fruit-jackfruit"
+ },
+ "pittedjackfruit": {
+  "en": "Pitted jackfruit",
+  "key": "wildcraftfruit:item-fruit-pittedjackfruit"
+ },
+ "cempedak": {
+  "en": "Cempedak",
+  "key": "wildcraftfruit:item-fruit-cempedak"
+ },
+ "pittedcempedak": {
+  "en": "Pitted cempedak",
+  "key": "wildcraftfruit:item-fruit-pittedcempedak"
+ },
+ "beachrose": {
+  "en": "Beach rose hips",
+  "key": "wildcraftfruit:item-fruit-beachrose"
+ },
+ "bitterorange": {
+  "en": "Bitter orange",
+  "key": "wildcraftfruit:item-fruit-bitterorange"
+ },
+ "swamphuckle": {
+  "en": "Swamp huckleberry",
+  "key": "wildcraftfruit:item-fruit-swamphuckle"
+ },
+ "rambutan": {
+  "en": "Rambutan",
+  "key": "wildcraftfruit:item-fruit-rambutan"
+ },
+ "waterapple": {
+  "en": "Water jambu",
+  "key": "wildcraftfruit:item-fruit-waterapple"
+ },
+ "greatroseapple": {
+  "en": "Great jambu",
+  "key": "wildcraftfruit:item-fruit-greatroseapple"
+ },
+ "honeydewmelon": {
+  "en": "Honeydew melon slice",
+  "key": "wildcraftfruit:item-fruit-honeydewmelon"
+ },
+ "dewberry": {
+  "en": "Dewberry",
+  "key": "wildcraftfruit:item-fruit-dewberry"
+ },
+ "yew": {
+  "en": "Yew berry",
+  "key": "wildcraftfruit:item-fruit-yew"
+ },
+ "pittedyew": {
+  "en": "Pitted yew berry",
+  "key": "wildcraftfruit:item-fruit-pittedyew"
+ },
+ "lime": {
+  "en": "Lime",
+  "key": "wildcraftfruit:item-fruit-lime"
+ },
+ "kolomikta": {
+  "en": "Kolomikta",
+  "key": "wildcraftfruit:item-fruit-kolomikta"
+ },
+ "granadilla": {
+  "en": "Granadilla",
+  "key": "wildcraftfruit:item-fruit-granadilla"
+ },
+ "grapefruit": {
+  "en": "Grapefruit",
+  "key": "wildcraftfruit:item-fruit-grapefruit"
+ },
+ "aronia": {
+  "en": "Chokeberry",
+  "key": "wildcraftfruit:item-fruit-aronia"
+ },
+ "sorb": {
+  "en": "Sorb apple",
+  "key": "wildcraftfruit:item-fruit-sorb"
+ },
+ "sandpear": {
+  "en": "Sand pear",
+  "key": "wildcraftfruit:item-fruit-sandpear"
+ },
+ "crabapple": {
+  "en": "Crabapple",
+  "key": "wildcraftfruit:item-fruit-crabapple"
+ },
+ "walnut": {
+  "en": "Walnuts",
+  "key": "wildcraftfruit:item-dryfruit-walnut"
+ },
+ "walnutshelled": {
+  "en": "Shelled walnuts",
+  "key": "wildcraftfruit:item-nut-walnutshelled"
+ },
+ "kasturi": {
+  "en": "Kasturi",
+  "key": "wildcraftfruit:item-fruit-kasturi"
+ },
+ "pulasan": {
+  "en": "Pulasan",
+  "key": "wildcraftfruit:item-fruit-pulasan"
+ },
+ "makrut": {
+  "en": "Makrut",
+  "key": "wildcraftfruit:item-fruit-makrut"
+ },
+ "greenstrawberry": {
+  "en": "Green strawberry",
+  "key": "wildcraftfruit:item-fruit-greenstrawberry"
+ },
+ "boysenberry": {
+  "en": "Boysenberry",
+  "key": "wildcraftfruit:item-fruit-boysenberry"
+ },
+ "loganberry": {
+  "en": "Loganberry",
+  "key": "wildcraftfruit:item-fruit-loganberry"
+ },
+ "woodbine": {
+  "en": "Woodbine berry",
+  "key": "wildcraftfruit:item-fruit-woodbine"
+ },
+ "josta": {
+  "en": "Jostaberry",
+  "key": "wildcraftfruit:item-fruit-josta"
+ },
+ "smoothavocado": {
+  "en": "Smoothskin avocado",
+  "key": "wildcraftfruit:item-vegetable-smoothavocado"
+ },
+ "marang": {
+  "en": "Marang",
+  "key": "wildcraftfruit:item-fruit-marang"
+ },
+ "pittedmarang": {
+  "en": "Pitted marang",
+  "key": "wildcraftfruit:item-fruit-pittedmarang"
+ },
+ "ber": {
+  "en": "Ber fruit",
+  "key": "wildcraftfruit:item-fruit-ber"
+ },
+ "belladonna": {
+  "en": "Belladonna",
+  "key": "wildcraftfruit:item-fruit-belladonna"
+ },
+ "baneberry": {
+  "en": "Baneberry",
+  "key": "wildcraftfruit:item-fruit-baneberry"
+ },
+ "bearberry": {
+  "en": "Bearberry",
+  "key": "wildcraftfruit:item-fruit-bearberry"
+ },
+ "hairyeggplant": {
+  "en": "Terung asam",
+  "key": "wildcraftfruit:item-fruit-hairyeggplant"
+ },
+ "orangebellpepper": {
+  "en": "Orange bell pepper",
+  "key": "wildcraftfruit:item-vegetable-orangebellpepper"
+ },
+ "redbellpepper": {
+  "en": "Red bell pepper",
+  "key": "wildcraftfruit:item-vegetable-redbellpepper"
+ },
+ "yellowbellpepper": {
+  "en": "Yellow bell pepper",
+  "key": "wildcraftfruit:item-vegetable-yellowbellpepper"
+ },
+ "greenbellpepper": {
+  "en": "Green bell pepper",
+  "key": "wildcraftfruit:item-vegetable-greenbellpepper"
+ },
+ "jalapeno": {
+  "en": "Jalapeno pepper",
+  "key": "wildcraftfruit:item-vegetable-jalapeno"
+ },
+ "cayenne": {
+  "en": "Cayenne pepper",
+  "key": "wildcraftfruit:item-vegetable-cayenne"
+ },
+ "habanero": {
+  "en": "Habanero pepper",
+  "key": "wildcraftfruit:item-vegetable-habanero"
+ },
+ "tabasco": {
+  "en": "Tabasco pepper",
+  "key": "wildcraftfruit:item-vegetable-tabasco"
+ },
+ "tomato": {
+  "en": "Tomato",
+  "key": "wildcraftfruit:item-vegetable-tomato"
+ },
+ "oxheart": {
+  "en": "Oxheart tomato",
+  "key": "wildcraftfruit:item-vegetable-oxheart"
+ },
+ "romatomato": {
+  "en": "Roma tomato",
+  "key": "wildcraftfruit:item-vegetable-romatomato"
+ },
+ "wildtomato": {
+  "en": "Wild tomato",
+  "key": "wildcraftfruit:item-fruit-wildtomato"
+ },
+ "newhusktomato": {
+  "en": "Husk cherry",
+  "key": "wildcraftfruit:item-fruit-newhusktomato"
+ },
+ "tomatillo": {
+  "en": "Tomatillo",
+  "key": "wildcraftfruit:item-vegetable-tomatillo"
+ },
+ "falsetomato": {
+  "en": "False tomato",
+  "key": "wildcraftfruit:item-fruit-falsetomato"
+ },
+ "quincelet": {
+  "en": "Quincelet",
+  "key": "wildcraftfruit:item-fruit-quincelet"
+ },
+ "bitteracorn": {
+  "en": "Summer acorns",
+  "key": "wildcraftfruit:item-nut-bitteracorn"
+ },
+ "bitteracornshelled": {
+  "en": "Crushed summer acorns",
+  "key": "wildcraftfruit:item-nut-bitteracornshelled"
+ },
+ "burracorn": {
+  "en": "Burr acorns",
+  "key": "wildcraftfruit:item-nut-burracorn"
+ },
+ "burracornshelled": {
+  "en": "Shelled burr acorns",
+  "key": "wildcraftfruit:item-nut-burracornshelled"
+ },
+ "ginkgowhole": {
+  "en": "Ginkgo fruit",
+  "key": "wildcraftfruit:item-fruit-ginkgowhole"
+ },
+ "ginkgopulp": {
+  "en": "Ginkgo flesh",
+  "key": "wildcraftfruit:item-fruit-ginkgopulp"
+ },
+ "ginkgoseed": {
+  "en": "Ginkgo seeds",
+  "key": "wildcraftfruit:item-nut-ginkgoseed"
+ },
+ "cookedginkgoseed": {
+  "en": "Baked ginkgo seeds",
+  "key": "wildcraftfruit:item-nut-cookedginkgoseed"
+ },
+ "hackberry": {
+  "en": "Ground hackberry nutlets",
+  "key": "wildcraftfruit:item-groundnut-hackberry"
+ },
+ "cashew": {
+  "en": "Ground cashew nuts",
+  "key": "wildcraftfruit:item-groundnut-cashew"
+ },
+ "pistachio": {
+  "en": "Ground pistachio nuts",
+  "key": "wildcraftfruit:item-groundnut-pistachio"
+ },
+ "bladdernut": {
+  "en": "Bladdernuts",
+  "key": "wildcraftfruit:item-nut-bladdernut"
+ },
+ "bloodorange": {
+  "en": "Blood orange",
+  "key": "wildcraftfruit:item-fruit-bloodorange"
+ },
+ "mandarin": {
+  "en": "Mandarin",
+  "key": "wildcraftfruit:item-fruit-mandarin"
+ },
+ "tangerine": {
+  "en": "Tangerine",
+  "key": "wildcraftfruit:item-fruit-tangerine"
+ },
+ "bergamot": {
+  "en": "Bergamot",
+  "key": "wildcraftfruit:item-fruit-bergamot"
+ },
+ "pinklemon": {
+  "en": "Pink lemon",
+  "key": "wildcraftfruit:item-fruit-pinklemon"
+ },
+ "biasong": {
+  "en": "Biasong",
+  "key": "wildcraftfruit:item-fruit-biasong"
+ },
+ "yuzu": {
+  "en": "Yuzu",
+  "key": "wildcraftfruit:item-fruit-yuzu"
+ },
+ "shangjuan": {
+  "en": "Shangjuan",
+  "key": "wildcraftfruit:item-fruit-shangjuan"
+ },
+ "oroblanco": {
+  "en": "Oroblanco",
+  "key": "wildcraftfruit:item-fruit-oroblanco"
+ },
+ "desertlime": {
+  "en": "Desert lime",
+  "key": "wildcraftfruit:item-fruit-desertlime"
+ },
+ "meyerlemon": {
+  "en": "Meyer lemon",
+  "key": "wildcraftfruit:item-fruit-meyerlemon"
+ },
+ "tangelo": {
+  "en": "Tangelo",
+  "key": "wildcraftfruit:item-fruit-tangelo"
+ },
+ "clementine": {
+  "en": "Clementine",
+  "key": "wildcraftfruit:item-fruit-clementine"
+ },
+ "trifoliate": {
+  "en": "Trifoliate orange",
+  "key": "wildcraftfruit:item-fruit-trifoliate"
+ },
+ "calamansi": {
+  "en": "Calamansi",
+  "key": "wildcraftfruit:item-fruit-calamansi"
+ },
+ "ballart": {
+  "en": "Ballart berry",
+  "key": "wildcraftfruit:item-fruit-ballart"
+ },
+ "barrelcactus": {
+  "en": "Barrel cactus fruit",
+  "key": "wildcraftfruit:item-fruit-barrelcactus"
+ },
+ "blackmulberry": {
+  "en": "Black mulberry",
+  "key": "wildcraftfruit:item-fruit-blackmulberry"
+ },
+ "redmulberry": {
+  "en": "Red mulberry",
+  "key": "wildcraftfruit:item-fruit-redmulberry"
+ },
+ "grapeseed": {
+  "en": "Grape seeds",
+  "key": "wildcraftfruit:item-nut-grapeseed"
+ },
+ "sugarcane": {
+  "en": "Sugarcane",
+  "key": "wildcraftfruit:item-fruit-sugarcane"
+ },
+ "pooraberry": {
+  "en": "Pooraberry",
+  "key": "wildcraftfruit:item-fruit-pooraberry"
+ },
+ "beautyberry": {
+  "en": "Beautyberry",
+  "key": "game:item-fruit-beautyberry"
+ },
+ "strawberry": {
+  "en": "Wild strawberry",
+  "key": "game:item-fruit-strawberry"
+ },
+ "redcurrant": {
+  "en": "Red currant",
+  "key": "game:item-fruit-redcurrant"
+ },
+ "blackcurrant": {
+  "en": "Black currant",
+  "key": "game:item-fruit-blackcurrant"
+ },
+ "whitecurrant": {
+  "en": "White currant",
+  "key": "game:item-fruit-whitecurrant"
+ }
+}

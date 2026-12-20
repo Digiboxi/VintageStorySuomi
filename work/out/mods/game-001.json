@@ -1,0 +1,18 @@
+{
+ "heldhelp-spearfish": "Keihästä kala",
+ "heldhelp-removefish": "Irrota kala",
+ "trait-sp:smith": "<font color=\"#84ff84\">• Seppä </font>",
+ "trait-sp:drosshand": "<font color=\"#ff8484\">• Kuonakoura </font>",
+ "traitname-sp:smith": "Seppä",
+ "traitname-sp:drosshand": "Kuonakoura",
+ "traitdesc-sp:smith": "Syntynyt seppä: työkalujen korjaamisesta tulee pienemmät haitat ja takomisen laatu on parempi",
+ "traitdesc-sp:drosshand": "Takominen ei ole vahvuutesi: työkalujen korjaamisesta tulee suuremmat haitat ja takomisen laatu on heikompi",
+ "charattribute-sp:toolRepairPenalty-0.2": "Pienentää työkalujen korjaamisen haittoja 20 %",
+ "charattribute-sp:toolRepairPenalty--0.1": "Suurentaa työkalujen korjaamisen haittoja 10 %",
+ "charattribute-sp:smithingQuality-0.2": "Parantaa taottujen esineiden kestävyyttä 20 %",
+ "charattribute-sp:smithingQuality--0.1": "Heikentää taottujen esineiden kestävyyttä 10 %",
+ "requires": "vaatii",
+ "Mold for": "Muotti kohteelle",
+ "Requires for casting": "Valamiseen tarvitaan",
+ "Can be cast in": "Voidaan valaa muotissa"
+}

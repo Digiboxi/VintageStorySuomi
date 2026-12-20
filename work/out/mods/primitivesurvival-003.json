@@ -1,0 +1,14 @@
+{
+ "item-smokedmeat-redmeat-cooked": "Savustettu punaliha (kypsennetty)",
+ "item-smokedmeat-bushmeat-cooked": "Savustettu villieläinliha (kypsennetty)",
+ "item-smokedmeat-poultry-cooked": "Savustettu siipikarja (kypsennetty)",
+ "item-smokedmeat-fish-cooked": "Savustettu kala (kypsennetty)",
+ "item-smokedmeat-redmeat-charred": "Savustettu punaliha (kärähtänyt)",
+ "item-smokedmeat-bushmeat-charred": "Savustettu villieläinliha (kärähtänyt)",
+ "item-smokedmeat-poultry-charred": "Savustettu siipikarja (kärähtänyt)",
+ "item-smokedmeat-fish-charred": "Savustettu kala (kärähtänyt)",
+ "recipeingredient-item-jerky-insturmentalcase": "Kuivaliha",
+ "fishingstocksat": "kalakannat ovat täällä ehtyneet {0} %",
+ "blockdesc-furrowedland-*": "Aloita vakojen kaivaminen vesilähteeltä ja etene sisämaahan päin, niin vako täyttyy vedellä automaattisesti. Muuten sinun on täytettävä vako ämpärillä (jos nestelähteiden siirtäminen on pelissä käytössä).",
+ "block-floatingdock-aged-*": "Kelluva laituri (Vanha tammi)"
+}

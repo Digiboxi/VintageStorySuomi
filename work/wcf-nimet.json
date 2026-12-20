@@ -1,0 +1,1484 @@
+{
+  "huckleberry": {
+    "en": "Mountain huckleberry",
+    "fi": "Vuorimustikka",
+    "fi_yhdys": "vuorimustikka-",
+    "varma": false
+  },
+  "snowberry": {
+    "en": "Snowberry",
+    "fi": "Lumimarja",
+    "fi_yhdys": "lumimarja-",
+    "varma": true
+  },
+  "dogrose": {
+    "en": "Dogrose hips",
+    "fi": "Koiranruusunkiulukat",
+    "fi_yhdys": "koiranruusunkiulukka-",
+    "varma": true
+  },
+  "elderberry": {
+    "en": "Dwarf elderberry",
+    "fi": "Peltoseljanmarja",
+    "fi_yhdys": "peltoseljanmarja-",
+    "varma": true
+  },
+  "gooseberry": {
+    "en": "Gooseberry",
+    "fi": "Karviaismarja",
+    "fi_yhdys": "karviais-",
+    "varma": true
+  },
+  "honeysuckle": {
+    "en": "Blue honeysuckle",
+    "fi": "Sinikuusamanmarja",
+    "fi_yhdys": "sinikuusama-",
+    "varma": true
+  },
+  "blueraspberry": {
+    "en": "Blue raspberry",
+    "fi": "Sinivadelma",
+    "fi_yhdys": "sinivadelma-",
+    "varma": false
+  },
+  "wolfberry": {
+    "en": "Mezereon berry",
+    "fi": "Näsiänmarja",
+    "fi_yhdys": "näsiänmarja-",
+    "varma": true
+  },
+  "husktomato": {
+    "en": "Paper lantern berry",
+    "fi": "Lyhtykoisonmarja",
+    "fi_yhdys": "lyhtykoiso-",
+    "varma": true
+  },
+  "crowberry": {
+    "en": "Crowberry",
+    "fi": "Variksenmarja",
+    "fi_yhdys": "variksenmarja-",
+    "varma": true
+  },
+  "bunchberry": {
+    "en": "Bunchberry",
+    "fi": "Kontiaisenmarja",
+    "fi_yhdys": "kontiaisenmarja-",
+    "varma": false
+  },
+  "spindle": {
+    "en": "Spindle",
+    "fi": "Sorvarinpensaan marja",
+    "fi_yhdys": "sorvarinpensaanmarja-",
+    "varma": false
+  },
+  "apricot": {
+    "en": "Apricot",
+    "fi": "Aprikoosi",
+    "fi_yhdys": "aprikoosi-",
+    "varma": true
+  },
+  "citron": {
+    "en": "Citron",
+    "fi": "Sukaattisitruuna",
+    "fi_yhdys": "sukaattisitruuna-",
+    "varma": true
+  },
+  "cocoa": {
+    "en": "Cocoa pod",
+    "fi": "Kaakaohedelmä",
+    "fi_yhdys": "kaakao-",
+    "varma": true
+  },
+  "fig": {
+    "en": "Fig",
+    "fi": "Viikuna",
+    "fi_yhdys": "viikuna-",
+    "varma": true
+  },
+  "hawthorn": {
+    "en": "Hawthorn",
+    "fi": "Orapihlajanmarja",
+    "fi_yhdys": "orapihlajanmarja-",
+    "varma": true
+  },
+  "purpleplum": {
+    "en": "Purple plum",
+    "fi": "Violetti luumu",
+    "fi_yhdys": "violetti luumu-",
+    "varma": true
+  },
+  "quince": {
+    "en": "Quince",
+    "fi": "Kvitteni",
+    "fi_yhdys": "kvitteni-",
+    "varma": true
+  },
+  "pomelo": {
+    "en": "Pomelo",
+    "fi": "Pomelo",
+    "fi_yhdys": "pomelo-",
+    "varma": true
+  },
+  "feijoa": {
+    "en": "Feijoa",
+    "fi": "Feijoa",
+    "fi_yhdys": "feijoa-",
+    "varma": true
+  },
+  "cherryplum": {
+    "en": "Yellow cherryplum",
+    "fi": "Keltainen kirsikkaluumu",
+    "fi_yhdys": "keltainen kirsikkaluumu-",
+    "varma": true
+  },
+  "jujube": {
+    "en": "Jujube",
+    "fi": "Jujuba",
+    "fi_yhdys": "jujuba-",
+    "varma": true
+  },
+  "sallowthorn": {
+    "en": "Seaberry",
+    "fi": "Tyrni",
+    "fi_yhdys": "tyrni-",
+    "varma": true
+  },
+  "falseorange": {
+    "en": "False orange",
+    "fi": "Vale-appelsiini",
+    "fi_yhdys": "vale-appelsiini-",
+    "varma": false
+  },
+  "loquat": {
+    "en": "Loquat",
+    "fi": "Japaninmispeli",
+    "fi_yhdys": "japaninmispeli-",
+    "varma": true
+  },
+  "guajava": {
+    "en": "Guajava",
+    "fi": "Guajava",
+    "fi_yhdys": "guajava-",
+    "varma": true
+  },
+  "ugni": {
+    "en": "Ungi berry",
+    "fi": "Ugnimarja",
+    "fi_yhdys": "ugnimarja-",
+    "varma": false
+  },
+  "sumac": {
+    "en": "Sumac",
+    "fi": "Sumakki",
+    "fi_yhdys": "sumakki-",
+    "varma": true
+  },
+  "juniper": {
+    "en": "Juniper berry",
+    "fi": "Katajanmarja",
+    "fi_yhdys": "katajanmarja-",
+    "varma": true
+  },
+  "lingonberry": {
+    "en": "Lingonberry",
+    "fi": "Puolukka",
+    "fi_yhdys": "puolukka-",
+    "varma": true
+  },
+  "knyazberry": {
+    "en": "Knyazberry",
+    "fi": "Mesimarja",
+    "fi_yhdys": "mesimarja-",
+    "varma": true
+  },
+  "pokeberry": {
+    "en": "Pokeberry",
+    "fi": "Kermesmarja",
+    "fi_yhdys": "kermesmarja-",
+    "varma": true
+  },
+  "turkscap": {
+    "en": "Turk's cap apple",
+    "fi": "Turkinlakkiomena",
+    "fi_yhdys": "turkinlakkiomena-",
+    "varma": false
+  },
+  "fractureberry": {
+    "en": "Fractureberry",
+    "fi": "Paatsamanmarja",
+    "fi_yhdys": "paatsamanmarja-",
+    "varma": false
+  },
+  "kumquat": {
+    "en": "Kumquat",
+    "fi": "Kumkvatti",
+    "fi_yhdys": "kumkvatti-",
+    "varma": true
+  },
+  "cashewapple": {
+    "en": "Cashew apple",
+    "fi": "Cashewomena",
+    "fi_yhdys": "cashewomena-",
+    "varma": true
+  },
+  "cashewnut": {
+    "en": "Cashew nuts",
+    "fi": "Cashewpähkinät",
+    "fi_yhdys": "cashewpähkinä-",
+    "varma": true
+  },
+  "almond": {
+    "en": "Almonds",
+    "fi": "Mantelit",
+    "fi_yhdys": "manteli-",
+    "varma": true
+  },
+  "hazelnut": {
+    "en": "Hazelnuts",
+    "fi": "Hasselpähkinät",
+    "fi_yhdys": "hasselpähkinä-",
+    "varma": true
+  },
+  "chestnut": {
+    "en": "Chestnuts",
+    "fi": "Kastanjat",
+    "fi_yhdys": "kastanja-",
+    "varma": true
+  },
+  "commonhackberry": {
+    "en": "Common hackberry",
+    "fi": "Nokkospuunmarja",
+    "fi_yhdys": "nokkospuunmarja-",
+    "varma": false
+  },
+  "sugarhackberry": {
+    "en": "Sugar hackberry",
+    "fi": "Sokerinokkospuunmarja",
+    "fi_yhdys": "sokerinokkospuunmarja-",
+    "varma": false
+  },
+  "deserthackberry": {
+    "en": "Desert hackberry",
+    "fi": "Aavikkonokkospuunmarja",
+    "fi_yhdys": "aavikkonokkospuunmarja-",
+    "varma": false
+  },
+  "macadamia": {
+    "en": "Macadamia nuts",
+    "fi": "Makadamiapähkinät",
+    "fi_yhdys": "makadamiapähkinä-",
+    "varma": true
+  },
+  "macadamiashelled": {
+    "en": "Shelled macadamia nuts",
+    "fi": "Kuoritut makadamiapähkinät",
+    "fi_yhdys": "kuorittu makadamiapähkinä-",
+    "varma": true
+  },
+  "dwarfpinecone": {
+    "en": "Dwarf pine cone",
+    "fi": "Kääpiösembran käpy",
+    "fi_yhdys": "kääpiösembrankäpy-",
+    "varma": false
+  },
+  "pinenut": {
+    "en": "Stone pine nuts",
+    "fi": "Pinjansiemenet",
+    "fi_yhdys": "pinjansiemen-",
+    "varma": true
+  },
+  "rowanberry": {
+    "en": "Rowanberry",
+    "fi": "Pihlajanmarja",
+    "fi_yhdys": "pihlajanmarja-",
+    "varma": true
+  },
+  "blacknightshade": {
+    "en": "Black nightshade",
+    "fi": "Mustakoisonmarja",
+    "fi_yhdys": "mustakoisonmarja-",
+    "varma": true
+  },
+  "bitternightshade": {
+    "en": "Bitter nightshade",
+    "fi": "Punakoisonmarja",
+    "fi_yhdys": "punakoisonmarja-",
+    "varma": true
+  },
+  "naranjilla": {
+    "en": "Naranjilla",
+    "fi": "Naranjilla",
+    "fi_yhdys": "naranjilla-",
+    "varma": true
+  },
+  "crowseye": {
+    "en": "Crow's eye",
+    "fi": "Sudenmarja",
+    "fi_yhdys": "sudenmarja-",
+    "varma": true
+  },
+  "falsestrawberry": {
+    "en": "False strawberry",
+    "fi": "Valemansikka",
+    "fi_yhdys": "valemansikka-",
+    "varma": false
+  },
+  "numnum": {
+    "en": "Num-num berry",
+    "fi": "Num-num",
+    "fi_yhdys": "num-num-",
+    "varma": true
+  },
+  "pricklyheath": {
+    "en": "Prickly heath berry",
+    "fi": "Piikkikanervanmarja",
+    "fi_yhdys": "piikkikanervanmarja-",
+    "varma": false
+  },
+  "pistachioberry": {
+    "en": "Pistachio berry",
+    "fi": "Pistaasihedelmä",
+    "fi_yhdys": "pistaasihedelmä-",
+    "varma": false
+  },
+  "pistachionut": {
+    "en": "Pistachio nuts",
+    "fi": "Pistaasipähkinät",
+    "fi_yhdys": "pistaasipähkinä-",
+    "varma": true
+  },
+  "chestnutbaked": {
+    "en": "Roasted chestnuts",
+    "fi": "Paahdetut kastanjat",
+    "fi_yhdys": "paahdettu kastanja-",
+    "varma": true
+  },
+  "acorn": {
+    "en": "White acorns",
+    "fi": "Valkotammenterhot",
+    "fi_yhdys": "valkotammenterho-",
+    "varma": false
+  },
+  "acornshelled": {
+    "en": "Crushed white acorns",
+    "fi": "Murskatut valkotammenterhot",
+    "fi_yhdys": "murskattu valkotammenterho-",
+    "varma": false
+  },
+  "acornleached": {
+    "en": "Leached acorns",
+    "fi": "Huuhdotut tammenterhot",
+    "fi_yhdys": "huuhdottu tammenterho-",
+    "varma": true
+  },
+  "avocado": {
+    "en": "Black avocado",
+    "fi": "Musta avokado",
+    "fi_yhdys": "musta avokado-",
+    "varma": true
+  },
+  "peanut": {
+    "en": "Ground peanuts",
+    "fi": "Maapähkinärouhe",
+    "fi_yhdys": "maapähkinärouhe-",
+    "varma": true
+  },
+  "bluequandong": {
+    "en": "Blue quandong",
+    "fi": "Sinikvandong",
+    "fi_yhdys": "sinikvandong-",
+    "varma": false
+  },
+  "pandan": {
+    "en": "Hala fruit",
+    "fi": "Halahedelmä",
+    "fi_yhdys": "halahedelmä-",
+    "varma": false
+  },
+  "pandanbits": {
+    "en": "Hala segments",
+    "fi": "Halahedelmän lohkot",
+    "fi_yhdys": "halahedelmänlohko-",
+    "varma": false
+  },
+  "silvernettle": {
+    "en": "Silver nettle berry",
+    "fi": "Hopeakoisonmarja",
+    "fi_yhdys": "hopeakoisonmarja-",
+    "varma": false
+  },
+  "engkala": {
+    "en": "Engkala",
+    "fi": "Engkala",
+    "fi_yhdys": "engkala-",
+    "varma": false
+  },
+  "coralbead": {
+    "en": "Coral bead berry",
+    "fi": "Korallihelmimarja",
+    "fi_yhdys": "korallihelmimarja-",
+    "varma": false
+  },
+  "kawakawa": {
+    "en": "Kawakawa berry",
+    "fi": "Kawakawamarja",
+    "fi_yhdys": "kawakawamarja-",
+    "varma": false
+  },
+  "flaxlily": {
+    "en": "Flax lily berry",
+    "fi": "Pellavaliljanmarja",
+    "fi_yhdys": "pellavaliljanmarja-",
+    "varma": false
+  },
+  "bushlawyer": {
+    "en": "Bush lawyer berry",
+    "fi": "Köynnösvatukka",
+    "fi_yhdys": "köynnösvatukka-",
+    "varma": false
+  },
+  "pumpkinseed": {
+    "en": "Pumpkin seeds",
+    "fi": "Kurpitsansiemenet",
+    "fi_yhdys": "kurpitsansiemen-",
+    "varma": true
+  },
+  "breadnut": {
+    "en": "Breadfruit seeds",
+    "fi": "Leipäpuun siemenet",
+    "fi_yhdys": "leipäpuunsiemen-",
+    "varma": true
+  },
+  "breadnutbaked": {
+    "en": "Baked breadfruit seeds",
+    "fi": "Paahdetut leipäpuun siemenet",
+    "fi_yhdys": "paahdettu leipäpuunsiemen-",
+    "varma": true
+  },
+  "cherrypit": {
+    "en": "Cherry pits",
+    "fi": "Kirsikankivet",
+    "fi_yhdys": "kirsikankivi-",
+    "varma": true
+  },
+  "apricotpit": {
+    "en": "Apricot pits",
+    "fi": "Aprikoosinkivet",
+    "fi_yhdys": "aprikoosinkivi-",
+    "varma": true
+  },
+  "cashewwhole": {
+    "en": "Whole cashew",
+    "fi": "Kokonainen cashewhedelmä",
+    "fi_yhdys": "kokonainen cashewhedelmä-",
+    "varma": true
+  },
+  "pittedcherry": {
+    "en": "Pitted cherry",
+    "fi": "Kivetön kirsikka",
+    "fi_yhdys": "kivetön kirsikka-",
+    "varma": true
+  },
+  "pittedapricot": {
+    "en": "Pitted apricot",
+    "fi": "Kivetön aprikoosi",
+    "fi_yhdys": "kivetön aprikoosi-",
+    "varma": true
+  },
+  "pittedbreadfruit": {
+    "en": "Pitted breadfruit",
+    "fi": "Siemenetön leipäpuun hedelmä",
+    "fi_yhdys": "siemenetön leipäpuunhedelmä-",
+    "varma": true
+  },
+  "gardenstrawberry": {
+    "en": "Strawberry",
+    "fi": "Mansikka",
+    "fi_yhdys": "mansikka-",
+    "varma": true
+  },
+  "roseapple": {
+    "en": "Wax jambu",
+    "fi": "Vahajambu",
+    "fi_yhdys": "vahajambu-",
+    "varma": false
+  },
+  "blacknightshadeunripe": {
+    "en": "Black nightshade",
+    "fi": "Mustakoisonmarja",
+    "fi_yhdys": "mustakoisonmarja-",
+    "varma": true
+  },
+  "lemonaspen": {
+    "en": "Lemon aspen berry",
+    "fi": "Sitruunahaapamarja",
+    "fi_yhdys": "sitruunahaapamarja-",
+    "varma": false
+  },
+  "redquandong": {
+    "en": "Red quandong",
+    "fi": "Punakvandong",
+    "fi_yhdys": "punakvandong-",
+    "varma": false
+  },
+  "illawarra": {
+    "en": "Illawarra plum",
+    "fi": "Illawarranluumu",
+    "fi_yhdys": "illawarranluumu-",
+    "varma": false
+  },
+  "beachalmondwhole": {
+    "en": "Beach almond fruit",
+    "fi": "Intianmantelin hedelmä",
+    "fi_yhdys": "intianmantelinhedelmä-",
+    "varma": false
+  },
+  "pittedbeachalmond": {
+    "en": "Beach almond flesh",
+    "fi": "Intianmantelin hedelmäliha",
+    "fi_yhdys": "intianmantelinhedelmäliha-",
+    "varma": false
+  },
+  "beachalmond": {
+    "en": "Beach almonds",
+    "fi": "Intianmantelit",
+    "fi_yhdys": "intianmanteli-",
+    "varma": false
+  },
+  "chinaberry": {
+    "en": "Chinaberry",
+    "fi": "Paratiisipuunmarja",
+    "fi_yhdys": "paratiisipuunmarja-",
+    "varma": false
+  },
+  "pittedchinaberry": {
+    "en": "Pitted chinaberry",
+    "fi": "Kivetön paratiisipuunmarja",
+    "fi_yhdys": "kivetön paratiisipuunmarja-",
+    "varma": false
+  },
+  "bunyacone": {
+    "en": "Bunya cone",
+    "fi": "Bunyakäpy",
+    "fi_yhdys": "bunyakäpy-",
+    "varma": false
+  },
+  "bunya": {
+    "en": "Bunya nuts",
+    "fi": "Bunyapähkinät",
+    "fi_yhdys": "bunyapähkinä-",
+    "varma": false
+  },
+  "lillypillypink": {
+    "en": "Pink lilly pilly",
+    "fi": "Vaaleanpunainen lillypilly",
+    "fi_yhdys": "vaaleanpunainen lillypilly-",
+    "varma": false
+  },
+  "lillypillyblue": {
+    "en": "Blue lilly pilly",
+    "fi": "Sininen lillypilly",
+    "fi_yhdys": "sininen lillypilly-",
+    "varma": false
+  },
+  "lillypillywhite": {
+    "en": "White lilly pilly",
+    "fi": "Valkoinen lillypilly",
+    "fi_yhdys": "valkoinen lillypilly-",
+    "varma": false
+  },
+  "honeypots": {
+    "en": "Honey-pots berry",
+    "fi": "Hunajaruukkumarja",
+    "fi_yhdys": "hunajaruukkumarja-",
+    "varma": false
+  },
+  "creepingpine": {
+    "en": "Pine strawberry",
+    "fi": "Mäntymansikka",
+    "fi_yhdys": "mäntymansikka-",
+    "varma": false
+  },
+  "achacha": {
+    "en": "Achacha",
+    "fi": "Achacha",
+    "fi_yhdys": "achacha-",
+    "varma": false
+  },
+  "seamango": {
+    "en": "Sea mango",
+    "fi": "Merimango",
+    "fi_yhdys": "merimango-",
+    "varma": false
+  },
+  "fingerlime": {
+    "en": "Finger lime",
+    "fi": "Sormilimetti",
+    "fi_yhdys": "sormilimetti-",
+    "varma": true
+  },
+  "midyimberry": {
+    "en": "Midyim berry",
+    "fi": "Midyim-marja",
+    "fi_yhdys": "midyim-marja-",
+    "varma": false
+  },
+  "munthari": {
+    "en": "Munthari",
+    "fi": "Munthari",
+    "fi_yhdys": "munthari-",
+    "varma": false
+  },
+  "bluetongue": {
+    "en": "Blue tongue berry",
+    "fi": "Sinikielimarja",
+    "fi_yhdys": "sinikielimarja-",
+    "varma": false
+  },
+  "oldmansaltbush": {
+    "en": "Oldman saltbush seeds",
+    "fi": "Ukkomaltsan siemenet",
+    "fi_yhdys": "ukkomaltsansiemen-",
+    "varma": false
+  },
+  "rubysaltbush": {
+    "en": "Ruby saltbush berry",
+    "fi": "Rubiinimaltsanmarja",
+    "fi_yhdys": "rubiinimaltsanmarja-",
+    "varma": false
+  },
+  "cheeseberry": {
+    "en": "Cheeseberry",
+    "fi": "Juustomarja",
+    "fi_yhdys": "juustomarja-",
+    "varma": false
+  },
+  "pineheath": {
+    "en": "Pine heath berry",
+    "fi": "Mäntykanervanmarja",
+    "fi_yhdys": "mäntykanervanmarja-",
+    "varma": false
+  },
+  "lemon": {
+    "en": "Lemon",
+    "fi": "Sitruuna",
+    "fi_yhdys": "sitruuna-",
+    "varma": true
+  },
+  "hackberrypit": {
+    "en": "Hackberry nutlets",
+    "fi": "Nokkospuun pähkylät",
+    "fi_yhdys": "nokkospuunpähkylä-",
+    "varma": false
+  },
+  "pilo": {
+    "en": "Pilo berry",
+    "fi": "Pilomarja",
+    "fi_yhdys": "pilomarja-",
+    "varma": false
+  },
+  "mingimingi": {
+    "en": "Mingimingi berry",
+    "fi": "Mingimingimarja",
+    "fi_yhdys": "mingimingimarja-",
+    "varma": false
+  },
+  "kakaha": {
+    "en": "Kakaha berry",
+    "fi": "Kakahamarja",
+    "fi_yhdys": "kakahamarja-",
+    "varma": false
+  },
+  "marita": {
+    "en": "Marita fruit",
+    "fi": "Maritahedelmä",
+    "fi_yhdys": "maritahedelmä-",
+    "varma": false
+  },
+  "maritabits": {
+    "en": "Marita pieces",
+    "fi": "Maritapalat",
+    "fi_yhdys": "maritapala-",
+    "varma": false
+  },
+  "foxgrape": {
+    "en": "Fox grape",
+    "fi": "Kettuviinirypäle",
+    "fi_yhdys": "kettuviinirypäle-",
+    "varma": false
+  },
+  "redgrape": {
+    "en": "Red grape",
+    "fi": "Punainen viinirypäle",
+    "fi_yhdys": "punainen viinirypäle-",
+    "varma": true
+  },
+  "blackgrape": {
+    "en": "Black grape",
+    "fi": "Musta viinirypäle",
+    "fi_yhdys": "musta viinirypäle-",
+    "varma": true
+  },
+  "whitegrape": {
+    "en": "Green grape",
+    "fi": "Vihreä viinirypäle",
+    "fi_yhdys": "vihreä viinirypäle-",
+    "varma": true
+  },
+  "virgingrape": {
+    "en": "Virgin grape",
+    "fi": "Villiviininmarja",
+    "fi_yhdys": "villiviininmarja-",
+    "varma": true
+  },
+  "watermelon": {
+    "en": "Watermelon slice",
+    "fi": "Vesimeloniviipale",
+    "fi_yhdys": "vesimeloni-",
+    "varma": true
+  },
+  "muskmelon": {
+    "en": "Musk melon slice",
+    "fi": "Myskimeloniviipale",
+    "fi_yhdys": "myskimeloni-",
+    "varma": true
+  },
+  "mirzamelon": {
+    "en": "Mirza melon slice",
+    "fi": "Mirzameloniviipale",
+    "fi_yhdys": "mirzameloni-",
+    "varma": false
+  },
+  "kolkhoznitsa": {
+    "en": "Kolkhoznitsa melon slice",
+    "fi": "Kolhoznitsameloniviipale",
+    "fi_yhdys": "kolhoznitsameloni-",
+    "varma": false
+  },
+  "blackelder": {
+    "en": "Black elderberry",
+    "fi": "Mustaseljanmarja",
+    "fi_yhdys": "mustaseljanmarja-",
+    "varma": true
+  },
+  "cucumber": {
+    "en": "Cucumber",
+    "fi": "Kurkku",
+    "fi_yhdys": "kurkku-",
+    "varma": true
+  },
+  "ivy": {
+    "en": "Ivy berry",
+    "fi": "Muratinmarja",
+    "fi_yhdys": "muratinmarja-",
+    "varma": true
+  },
+  "bryony": {
+    "en": "Bryony berry",
+    "fi": "Brionianmarja",
+    "fi_yhdys": "brionianmarja-",
+    "varma": false
+  },
+  "kiwi": {
+    "en": "Kiwi",
+    "fi": "Kiivi",
+    "fi_yhdys": "kiivi-",
+    "varma": true
+  },
+  "passionfruit": {
+    "en": "Passionfruit",
+    "fi": "Passionhedelmä",
+    "fi_yhdys": "passionhedelmä-",
+    "varma": true
+  },
+  "caperberry": {
+    "en": "Caperberry",
+    "fi": "Kaprismarja",
+    "fi_yhdys": "kaprismarja-",
+    "varma": true
+  },
+  "hairyappleberry": {
+    "en": "Hairy appleberry",
+    "fi": "Karvainen omenamarja",
+    "fi_yhdys": "karvainen omenamarja-",
+    "varma": false
+  },
+  "purpleappleberry": {
+    "en": "Purple appleberry",
+    "fi": "Violetti omenamarja",
+    "fi_yhdys": "violetti omenamarja-",
+    "varma": false
+  },
+  "nectarine": {
+    "en": "Nectarine",
+    "fi": "Nektariini",
+    "fi_yhdys": "nektariini-",
+    "varma": true
+  },
+  "damsonplum": {
+    "en": "Damson plum",
+    "fi": "Kriikuna",
+    "fi_yhdys": "kriikuna-",
+    "varma": true
+  },
+  "redplum": {
+    "en": "Red plum",
+    "fi": "Punainen luumu",
+    "fi_yhdys": "punainen luumu-",
+    "varma": true
+  },
+  "redcherryplum": {
+    "en": "Red cherryplum",
+    "fi": "Punainen kirsikkaluumu",
+    "fi_yhdys": "punainen kirsikkaluumu-",
+    "varma": true
+  },
+  "mazzard": {
+    "en": "Mazzard",
+    "fi": "Linnunkirsikka",
+    "fi_yhdys": "linnunkirsikka-",
+    "varma": true
+  },
+  "pittedmazzard": {
+    "en": "Pitted mazzard",
+    "fi": "Kivetön linnunkirsikka",
+    "fi_yhdys": "kivetön linnunkirsikka-",
+    "varma": true
+  },
+  "bearnut": {
+    "en": "Bearnuts",
+    "fi": "Turkinhasselpähkinät",
+    "fi_yhdys": "turkinhasselpähkinä-",
+    "varma": false
+  },
+  "pinecone": {
+    "en": "Stone pine cone",
+    "fi": "Pinjankäpy",
+    "fi_yhdys": "pinjankäpy-",
+    "varma": true
+  },
+  "dwarfpinenut": {
+    "en": "Dwarf pine nuts",
+    "fi": "Kääpiösembran siemenet",
+    "fi_yhdys": "kääpiösembransiemen-",
+    "varma": false
+  },
+  "cedarcone": {
+    "en": "Cedar pine cone",
+    "fi": "Siperiansembran käpy",
+    "fi_yhdys": "siperiansembrankäpy-",
+    "varma": true
+  },
+  "cedarnut": {
+    "en": "Cedar pine nuts",
+    "fi": "Setripähkinät",
+    "fi_yhdys": "setripähkinä-",
+    "varma": true
+  },
+  "greengage": {
+    "en": "Greengage",
+    "fi": "Renkloodi",
+    "fi_yhdys": "renkloodi-",
+    "varma": true
+  },
+  "sloe": {
+    "en": "Sloe",
+    "fi": "Oratuomenmarja",
+    "fi_yhdys": "oratuomenmarja-",
+    "varma": true
+  },
+  "wani": {
+    "en": "Wani",
+    "fi": "Wani",
+    "fi_yhdys": "wani-",
+    "varma": false
+  },
+  "burgundyapple": {
+    "en": "Burgundy apple",
+    "fi": "Viininpunainen omena",
+    "fi_yhdys": "viininpunainen omena-",
+    "varma": true
+  },
+  "wildapple": {
+    "en": "Wild apple",
+    "fi": "Metsäomena",
+    "fi_yhdys": "metsäomena-",
+    "varma": true
+  },
+  "bilberry": {
+    "en": "Bilberry",
+    "fi": "Metsämustikka",
+    "fi_yhdys": "metsämustikka-",
+    "varma": true
+  },
+  "jackfruit": {
+    "en": "Jackfruit",
+    "fi": "Jakkihedelmä",
+    "fi_yhdys": "jakkihedelmä-",
+    "varma": true
+  },
+  "pittedjackfruit": {
+    "en": "Pitted jackfruit",
+    "fi": "Siemenetön jakkihedelmä",
+    "fi_yhdys": "siemenetön jakkihedelmä-",
+    "varma": true
+  },
+  "cempedak": {
+    "en": "Cempedak",
+    "fi": "Cempedak",
+    "fi_yhdys": "cempedak-",
+    "varma": false
+  },
+  "pittedcempedak": {
+    "en": "Pitted cempedak",
+    "fi": "Siemenetön cempedak",
+    "fi_yhdys": "siemenetön cempedak-",
+    "varma": false
+  },
+  "beachrose": {
+    "en": "Beach rose hips",
+    "fi": "Kurtturuusunkiulukat",
+    "fi_yhdys": "kurtturuusunkiulukka-",
+    "varma": true
+  },
+  "bitterorange": {
+    "en": "Bitter orange",
+    "fi": "Pomeranssi",
+    "fi_yhdys": "pomeranssi-",
+    "varma": true
+  },
+  "swamphuckle": {
+    "en": "Swamp huckleberry",
+    "fi": "Suomustikka",
+    "fi_yhdys": "suomustikka-",
+    "varma": false
+  },
+  "rambutan": {
+    "en": "Rambutan",
+    "fi": "Rambutan",
+    "fi_yhdys": "rambutan-",
+    "varma": true
+  },
+  "waterapple": {
+    "en": "Water jambu",
+    "fi": "Vesijambu",
+    "fi_yhdys": "vesijambu-",
+    "varma": false
+  },
+  "greatroseapple": {
+    "en": "Great jambu",
+    "fi": "Isojambu",
+    "fi_yhdys": "isojambu-",
+    "varma": false
+  },
+  "honeydewmelon": {
+    "en": "Honeydew melon slice",
+    "fi": "Hunajameloniviipale",
+    "fi_yhdys": "hunajameloni-",
+    "varma": true
+  },
+  "dewberry": {
+    "en": "Dewberry",
+    "fi": "Sinivatukka",
+    "fi_yhdys": "sinivatukka-",
+    "varma": true
+  },
+  "yew": {
+    "en": "Yew berry",
+    "fi": "Marjakuusenmarja",
+    "fi_yhdys": "marjakuusenmarja-",
+    "varma": true
+  },
+  "pittedyew": {
+    "en": "Pitted yew berry",
+    "fi": "Siemenetön marjakuusenmarja",
+    "fi_yhdys": "siemenetön marjakuusenmarja-",
+    "varma": true
+  },
+  "lime": {
+    "en": "Lime",
+    "fi": "Limetti",
+    "fi_yhdys": "limetti-",
+    "varma": true
+  },
+  "kolomikta": {
+    "en": "Kolomikta",
+    "fi": "Kolomikta",
+    "fi_yhdys": "kolomikta-",
+    "varma": false
+  },
+  "granadilla": {
+    "en": "Granadilla",
+    "fi": "Granadilla",
+    "fi_yhdys": "granadilla-",
+    "varma": true
+  },
+  "grapefruit": {
+    "en": "Grapefruit",
+    "fi": "Greippi",
+    "fi_yhdys": "greippi-",
+    "varma": true
+  },
+  "aronia": {
+    "en": "Chokeberry",
+    "fi": "Aronia",
+    "fi_yhdys": "aronia-",
+    "varma": true
+  },
+  "sorb": {
+    "en": "Sorb apple",
+    "fi": "Kotipihlajanhedelmä",
+    "fi_yhdys": "kotipihlajanhedelmä-",
+    "varma": false
+  },
+  "sandpear": {
+    "en": "Sand pear",
+    "fi": "Nashipäärynä",
+    "fi_yhdys": "nashipäärynä-",
+    "varma": true
+  },
+  "crabapple": {
+    "en": "Crabapple",
+    "fi": "Marjaomena",
+    "fi_yhdys": "marjaomena-",
+    "varma": true
+  },
+  "walnut": {
+    "en": "Walnuts",
+    "fi": "Saksanpähkinät",
+    "fi_yhdys": "saksanpähkinä-",
+    "varma": true
+  },
+  "walnutshelled": {
+    "en": "Shelled walnuts",
+    "fi": "Kuoritut saksanpähkinät",
+    "fi_yhdys": "kuorittu saksanpähkinä-",
+    "varma": true
+  },
+  "kasturi": {
+    "en": "Kasturi",
+    "fi": "Kasturi",
+    "fi_yhdys": "kasturi-",
+    "varma": false
+  },
+  "pulasan": {
+    "en": "Pulasan",
+    "fi": "Pulasan",
+    "fi_yhdys": "pulasan-",
+    "varma": false
+  },
+  "makrut": {
+    "en": "Makrut",
+    "fi": "Makrutlimetti",
+    "fi_yhdys": "makrutlimetti-",
+    "varma": true
+  },
+  "greenstrawberry": {
+    "en": "Green strawberry",
+    "fi": "Nurmimansikka",
+    "fi_yhdys": "nurmimansikka-",
+    "varma": true
+  },
+  "boysenberry": {
+    "en": "Boysenberry",
+    "fi": "Boysenmarja",
+    "fi_yhdys": "boysenmarja-",
+    "varma": true
+  },
+  "loganberry": {
+    "en": "Loganberry",
+    "fi": "Loganmarja",
+    "fi_yhdys": "loganmarja-",
+    "varma": true
+  },
+  "woodbine": {
+    "en": "Woodbine berry",
+    "fi": "Pukinkuusamanmarja",
+    "fi_yhdys": "pukinkuusamanmarja-",
+    "varma": true
+  },
+  "josta": {
+    "en": "Jostaberry",
+    "fi": "Jostanmarja",
+    "fi_yhdys": "jostanmarja-",
+    "varma": true
+  },
+  "smoothavocado": {
+    "en": "Smoothskin avocado",
+    "fi": "Sileäkuorinen avokado",
+    "fi_yhdys": "sileäkuorinen avokado-",
+    "varma": true
+  },
+  "marang": {
+    "en": "Marang",
+    "fi": "Marang",
+    "fi_yhdys": "marang-",
+    "varma": false
+  },
+  "pittedmarang": {
+    "en": "Pitted marang",
+    "fi": "Siemenetön marang",
+    "fi_yhdys": "siemenetön marang-",
+    "varma": false
+  },
+  "ber": {
+    "en": "Ber fruit",
+    "fi": "Intianjujuba",
+    "fi_yhdys": "intianjujuba-",
+    "varma": false
+  },
+  "belladonna": {
+    "en": "Belladonna",
+    "fi": "Belladonna",
+    "fi_yhdys": "belladonna-",
+    "varma": true
+  },
+  "baneberry": {
+    "en": "Baneberry",
+    "fi": "Konnanmarja",
+    "fi_yhdys": "konnanmarja-",
+    "varma": true
+  },
+  "bearberry": {
+    "en": "Bearberry",
+    "fi": "Sianpuolukka",
+    "fi_yhdys": "sianpuolukka-",
+    "varma": true
+  },
+  "hairyeggplant": {
+    "en": "Terung asam",
+    "fi": "Terung asam",
+    "fi_yhdys": "terung asam -",
+    "varma": false
+  },
+  "orangebellpepper": {
+    "en": "Orange bell pepper",
+    "fi": "Oranssi paprika",
+    "fi_yhdys": "oranssi paprika-",
+    "varma": true
+  },
+  "redbellpepper": {
+    "en": "Red bell pepper",
+    "fi": "Punainen paprika",
+    "fi_yhdys": "punainen paprika-",
+    "varma": true
+  },
+  "yellowbellpepper": {
+    "en": "Yellow bell pepper",
+    "fi": "Keltainen paprika",
+    "fi_yhdys": "keltainen paprika-",
+    "varma": true
+  },
+  "greenbellpepper": {
+    "en": "Green bell pepper",
+    "fi": "Vihreä paprika",
+    "fi_yhdys": "vihreä paprika-",
+    "varma": true
+  },
+  "jalapeno": {
+    "en": "Jalapeno pepper",
+    "fi": "Jalapeño",
+    "fi_yhdys": "jalapeño-",
+    "varma": true
+  },
+  "cayenne": {
+    "en": "Cayenne pepper",
+    "fi": "Cayennepippuri",
+    "fi_yhdys": "cayennepippuri-",
+    "varma": true
+  },
+  "habanero": {
+    "en": "Habanero pepper",
+    "fi": "Habanero",
+    "fi_yhdys": "habanero-",
+    "varma": true
+  },
+  "tabasco": {
+    "en": "Tabasco pepper",
+    "fi": "Tabascochili",
+    "fi_yhdys": "tabascochili-",
+    "varma": false
+  },
+  "tomato": {
+    "en": "Tomato",
+    "fi": "Tomaatti",
+    "fi_yhdys": "tomaatti-",
+    "varma": true
+  },
+  "oxheart": {
+    "en": "Oxheart tomato",
+    "fi": "Häränsydäntomaatti",
+    "fi_yhdys": "häränsydäntomaatti-",
+    "varma": true
+  },
+  "romatomato": {
+    "en": "Roma tomato",
+    "fi": "Roma-tomaatti",
+    "fi_yhdys": "roma-tomaatti-",
+    "varma": true
+  },
+  "wildtomato": {
+    "en": "Wild tomato",
+    "fi": "Villitomaatti",
+    "fi_yhdys": "villitomaatti-",
+    "varma": true
+  },
+  "newhusktomato": {
+    "en": "Husk cherry",
+    "fi": "Maakirsikka",
+    "fi_yhdys": "maakirsikka-",
+    "varma": false
+  },
+  "tomatillo": {
+    "en": "Tomatillo",
+    "fi": "Tomatillo",
+    "fi_yhdys": "tomatillo-",
+    "varma": true
+  },
+  "falsetomato": {
+    "en": "False tomato",
+    "fi": "Valetomaatti",
+    "fi_yhdys": "valetomaatti-",
+    "varma": false
+  },
+  "quincelet": {
+    "en": "Quincelet",
+    "fi": "Ruusukvitteni",
+    "fi_yhdys": "ruusukvitteni-",
+    "varma": false
+  },
+  "bitteracorn": {
+    "en": "Summer acorns",
+    "fi": "Kesätammenterhot",
+    "fi_yhdys": "kesätammenterho-",
+    "varma": false
+  },
+  "bitteracornshelled": {
+    "en": "Crushed summer acorns",
+    "fi": "Murskatut kesätammenterhot",
+    "fi_yhdys": "murskattu kesätammenterho-",
+    "varma": false
+  },
+  "burracorn": {
+    "en": "Burr acorns",
+    "fi": "Takiaistammenterhot",
+    "fi_yhdys": "takiaistammenterho-",
+    "varma": false
+  },
+  "burracornshelled": {
+    "en": "Shelled burr acorns",
+    "fi": "Kuoritut takiaistammenterhot",
+    "fi_yhdys": "kuorittu takiaistammenterho-",
+    "varma": false
+  },
+  "ginkgowhole": {
+    "en": "Ginkgo fruit",
+    "fi": "Ginkgon hedelmä",
+    "fi_yhdys": "ginkgonhedelmä-",
+    "varma": true
+  },
+  "ginkgopulp": {
+    "en": "Ginkgo flesh",
+    "fi": "Ginkgon hedelmäliha",
+    "fi_yhdys": "ginkgonhedelmäliha-",
+    "varma": true
+  },
+  "ginkgoseed": {
+    "en": "Ginkgo seeds",
+    "fi": "Ginkgon siemenet",
+    "fi_yhdys": "ginkgonsiemen-",
+    "varma": true
+  },
+  "cookedginkgoseed": {
+    "en": "Baked ginkgo seeds",
+    "fi": "Paahdetut ginkgon siemenet",
+    "fi_yhdys": "paahdettu ginkgonsiemen-",
+    "varma": true
+  },
+  "hackberry": {
+    "en": "Ground hackberry nutlets",
+    "fi": "Nokkospuunpähkylärouhe",
+    "fi_yhdys": "nokkospuunpähkylärouhe-",
+    "varma": false
+  },
+  "cashew": {
+    "en": "Ground cashew nuts",
+    "fi": "Cashewrouhe",
+    "fi_yhdys": "cashewrouhe-",
+    "varma": true
+  },
+  "pistachio": {
+    "en": "Ground pistachio nuts",
+    "fi": "Pistaasirouhe",
+    "fi_yhdys": "pistaasirouhe-",
+    "varma": true
+  },
+  "bladdernut": {
+    "en": "Bladdernuts",
+    "fi": "Rakkopähkinät",
+    "fi_yhdys": "rakkopähkinä-",
+    "varma": false
+  },
+  "bloodorange": {
+    "en": "Blood orange",
+    "fi": "Veriappelsiini",
+    "fi_yhdys": "veriappelsiini-",
+    "varma": true
+  },
+  "mandarin": {
+    "en": "Mandarin",
+    "fi": "Mandariini",
+    "fi_yhdys": "mandariini-",
+    "varma": true
+  },
+  "tangerine": {
+    "en": "Tangerine",
+    "fi": "Tangeriini",
+    "fi_yhdys": "tangeriini-",
+    "varma": true
+  },
+  "bergamot": {
+    "en": "Bergamot",
+    "fi": "Bergamotti",
+    "fi_yhdys": "bergamotti-",
+    "varma": true
+  },
+  "pinklemon": {
+    "en": "Pink lemon",
+    "fi": "Vaaleanpunainen sitruuna",
+    "fi_yhdys": "vaaleanpunainen sitruuna-",
+    "varma": true
+  },
+  "biasong": {
+    "en": "Biasong",
+    "fi": "Biasong",
+    "fi_yhdys": "biasong-",
+    "varma": false
+  },
+  "yuzu": {
+    "en": "Yuzu",
+    "fi": "Yuzu",
+    "fi_yhdys": "yuzu-",
+    "varma": true
+  },
+  "shangjuan": {
+    "en": "Shangjuan",
+    "fi": "Shangjuan",
+    "fi_yhdys": "shangjuan-",
+    "varma": false
+  },
+  "oroblanco": {
+    "en": "Oroblanco",
+    "fi": "Oroblanco",
+    "fi_yhdys": "oroblanco-",
+    "varma": false
+  },
+  "desertlime": {
+    "en": "Desert lime",
+    "fi": "Aavikkolimetti",
+    "fi_yhdys": "aavikkolimetti-",
+    "varma": false
+  },
+  "meyerlemon": {
+    "en": "Meyer lemon",
+    "fi": "Meyer-sitruuna",
+    "fi_yhdys": "Meyer-sitruuna-",
+    "varma": true
+  },
+  "tangelo": {
+    "en": "Tangelo",
+    "fi": "Tangelo",
+    "fi_yhdys": "tangelo-",
+    "varma": true
+  },
+  "clementine": {
+    "en": "Clementine",
+    "fi": "Klementiini",
+    "fi_yhdys": "klementiini-",
+    "varma": true
+  },
+  "trifoliate": {
+    "en": "Trifoliate orange",
+    "fi": "Kolmilehtiappelsiini",
+    "fi_yhdys": "kolmilehtiappelsiini-",
+    "varma": false
+  },
+  "calamansi": {
+    "en": "Calamansi",
+    "fi": "Kalamansi",
+    "fi_yhdys": "kalamansi-",
+    "varma": true
+  },
+  "ballart": {
+    "en": "Ballart berry",
+    "fi": "Ballart-marja",
+    "fi_yhdys": "ballart-marja-",
+    "varma": false
+  },
+  "barrelcactus": {
+    "en": "Barrel cactus fruit",
+    "fi": "Tynnyrikaktuksen hedelmä",
+    "fi_yhdys": "tynnyrikaktushedelmä-",
+    "varma": false
+  },
+  "blackmulberry": {
+    "en": "Black mulberry",
+    "fi": "Mustamulperi",
+    "fi_yhdys": "mustamulperi-",
+    "varma": true
+  },
+  "redmulberry": {
+    "en": "Red mulberry",
+    "fi": "Punamulperi",
+    "fi_yhdys": "punamulperi-",
+    "varma": true
+  },
+  "grapeseed": {
+    "en": "Grape seeds",
+    "fi": "Viinirypäleensiemenet",
+    "fi_yhdys": "viinirypäleensiemen-",
+    "varma": true
+  },
+  "sugarcane": {
+    "en": "Sugarcane",
+    "fi": "Sokeriruoko",
+    "fi_yhdys": "sokeriruoko-",
+    "varma": true
+  },
+  "pooraberry": {
+    "en": "Pooraberry",
+    "fi": "Pooramarja",
+    "fi_yhdys": "pooramarja-",
+    "varma": false
+  },
+  "beautyberry": {
+    "en": "Beautyberry",
+    "fi": "Helmimarja",
+    "fi_yhdys": "helmimarja-",
+    "varma": true
+  },
+  "strawberry": {
+    "en": "Wild strawberry",
+    "fi": "Metsämansikka",
+    "fi_yhdys": "metsämansikka-",
+    "varma": true
+  },
+  "redcurrant": {
+    "en": "Red currant",
+    "fi": "Punaherukka",
+    "fi_yhdys": "punaherukka-",
+    "varma": true
+  },
+  "blackcurrant": {
+    "en": "Black currant",
+    "fi": "Mustaherukka",
+    "fi_yhdys": "mustaherukka-",
+    "varma": true
+  },
+  "whitecurrant": {
+    "en": "White currant",
+    "fi": "Valkoherukka",
+    "fi_yhdys": "valkoherukka-",
+    "varma": true
+  }
+}

@@ -142,3 +142,23 @@ Kun termiä ei löydy tästä, katsotaan erän `examples`-kentän vanhoja kään
 | coordinate overlay | koordinaattinäyttö |
 | chunk (maailman lohko) | lohko |
 | groundlings | maahiset |
+
+## Modien käännöksissä (vaihe 5) vakiintuneet
+
+| en | fi |
+|---|---|
+| Head Mount | X:n täytetty pää (naaras/uros/vasa) |
+| Taxidermy | Täytetty X (uros) |
+| (Partially) Tamed | (osittain) kesytetty |
+| Pelt / Oiled Hide | -talja / rasvattu …vuota |
+| Tusks (norsu) | syöksyhampaat |
+| calf (nauta) / fawn (hirvieläin) / calf (norsu, merilehmä) | vasikka / vasa / poikanen |
+| clipping (green) / (dry) | pistokas (tuore) / (kuivunut) |
+| scion / growth / root sucker | varte / verso / juurivesa |
+| chacha / liqueur / puree / nut bar | -tšatša / -likööri / -sose / -patukka |
+| pomace wine | puristeviini |
+| trellis | säleikkö |
+| construction site (Shipwright) | rakennuspaikka |
+| frame / super / brood box (mehiläiset) | kehä / hunajalaatikko / sikiölaatikko |
+| map marker | karttamerkki |
+| Wildcraftin hedelmä- ja kasvinimet | work/wcf-nimet.json |

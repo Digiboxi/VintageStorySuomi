@@ -1,0 +1,5 @@
+{
+ "realsmoke:Config.Setting.Enabled": "Ota RealSmoke käyttöön",
+ "realsmoke:realsmokeguide-title": "Real Smoke",
+ "realsmoke:realsmokeguide-text": "<strong>Real Smoke</strong><br><br>Monet polttoaineet tuottavat palaessaan savua, ja jotkin niistä todella paljon. Tulen täytyy hengittää: osa tulista sammuu nopeasti, jos savu ei pääse pois. Tulen lajista riippuen monet tulet voivat päästää savunsa joko ylöspäin tai sivulle. <br><br>Mitä kuumempi tuli, sitä kuumempi savu. Savun lämpötilan ja määrän näkee sen ulkonäöstä. Savu nousee vain kuumana, ja ulkona se hajoaa nopeammin. Myös tuuli vaikuttaa siihen.<br><br>Ilman kunnollista ilmanvaihtoa savu voi täyttää huoneet ja tukahduttaa tulet. Savu voi nousta <a href=\"handbook://block-claybrickchimney-four-red-ns\">savupiippujen</a> kautta. Jos savu ei pääse nousemaan suoraan ylös esteen takia, se ohjautuu kelvolliseen savupiippuun, kunhan savupiippu on viistosti yläpuolella tai suoraan yläpuolella. Kelvollinen savupiippu koostuu ei-kiinteistä kuutioista, enintään 16 kuution korkuisena (muutettavissa), ja sen päällä on savupiippukuutio. Kun taltat kuutioita, muista, että kaikki 4x4-reikää pienempi rajoittaa savua."
+}
