@@ -111,6 +111,12 @@ Kun termiä ei löydy tästä, katsotaan erän `examples`-kentän vanhoja kään
 | Nadiyan (kansa, proosassa) | nadiyalainen |
 | henkilö- ja paikannimet | alkuperäisinä (Jonas, Tobias, Bearfirth) |
 | Diet of Kings | Kuninkaiden kokous |
+| Forlorn Hope | Hylätty toivo (pieni t; "Hylätty toivo -vyö", "Hylätyn toivon ritarikunta") |
+| Blackguard X | Öykkärin X |
+| firepit | nuotio (ei tulisija) |
+| temporal storm | aikamyrsky |
+| cassava | kassava |
+| plank | lauta |
 | The Devastation / The Lens / the Rot | Tuhomaa / Linssi / Mätä |
 | Traveler (tarinahahmo) | Kulkija |
 | mead | sima |

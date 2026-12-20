@@ -61,5 +61,7 @@
 	"item-hoovedwearables-lowerbackside-saddlebags1": "Satulalaukut",
 	"item-hoovedwearables-lowerbackside-saddlebags2": "Tukevat satulalaukut",
 	"setting-name-coordinatehud": "Koordinaattinäyttö",
-	"setting-name-blockinteractioninfohud": "Kuutioiden vuorovaikutusohje"
+	"setting-name-blockinteractioninfohud": "Kuutioiden vuorovaikutusohje",
+	"block-planks-bamboo": "Bambulaudat",
+	"Block behavior {0} for block {1} not found": "Kuution {1} käyttäytymistä {0} ei löydy"
 }

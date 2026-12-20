@@ -100,3 +100,15 @@
 - Poikaset: cub/kit/pup → pentu, fawn → vasa, kid → kili, lamb → karitsa, leveret → poikanen
 - YHTENÄISTETTY: markhor → kierteissarvivuohi; Forlorn Hope → Hylätty toivo (pieni t)
 - EPÄVARMA ristiriita: tur → "kaukasiantur" (b031/b033) vs Dagestan tur → "itäkaukasiantuuri" (b038–b040)
+
+## Vaihe 4: katselmointi
+- r008: 178 korjausta. temporal gear → aikojen ratas (oli "ajallinen ratas"), abacus → helmitaulu, alidade → alidadi, banner pole → lipputanko, glider → liidin, firestarter → tulentekoväline, How to Use → Käyttöohje, Uses → Käyttökohteet, night vision mask → yönäkönaamari, prosentit "20 %"
+- LINJAUS: firepit → nuotio (vanha peli 21× "tulisija"). TODO lopuksi: varmista, ettei firepit-avaimiin jää "tulisijaa"
+- r004: 127 korjausta. seed → siemenluku, cassava → kassava (vanha "mainiokki" oli kirjoitusvirhe sanasta maniokki), dynamic color grading → dynaaminen värimäärittely, leggings → legginsit, Great Steppe → Suuri aro, torc → kaularengas, aqua vitae → akvaviitti; poistettu nollanlevyiset välilyönnit (U+200B)
+- RISTIRIITA lopuksi: r004 käyttää "Hylätty Toivo" (iso T), linjaus on "Hylätty toivo" (pieni t, myös "Hylätty toivo -vyö"); Öykkäri-esineet genetiiviin ("Öykkärin legginsit")
+- r005: 213 korjausta. Kassava (ei mainiokki), egg → muna, seed → siemenluku, land claim allowance → maavaltauskiintiö, tick rate → tikkitaajuus, ashlar → harkkokivi (-laatta, -portaat), "It belongs to {0}" → "Omistaja: {0}"; paikkamerkkien päätteet poistettu ("{1}:lle" → "pelaajalle {1}"); merkitysvirheet: "Humalassa" → "Juotuna", "Moderaattori" → "Modi", "Estä tieto" → kuutiotieto
+- TARKISTA lopuksi: "with {0}" → r005 "{0} kanssa" vs b020 "jossa on {0}" (eri konteksteissa voi olla ok)
+- r006: 112 korjausta. Pelin mekaniikka → Pelimekaniikka; rough (gem) → hiomaton; peridot → peridootti (ei peridotiitti); daub → savilaasti; work item → työkappale; Knap → Iske; chute → kouru; tongs → pihdit (myös handbooksearch); halkeama → aikarepeämä; vaeltelija → vaeltaja; ajallinen myrsky → aikamyrsky; malminetsinnän käsikirjasta puuttunut kappale käännetty
+- r001: 174 korjausta. paanuharjapalikka → kattotiilikuutio; tulisija → nuotio; ikääntynyt → vanha; halite → haliitti (rocksalt = vuorisuola); terra preta → musta multa; molybdochalkos → molybdokalkos; fire clay tile → tulisavikaakeli; polychromy → monivärisyys; offset bond → porrastettu; "Räjähtäväinen laatta" → "Etho-laatta"; smeltdesc-kaavat korjattu
+- r007: 263 korjausta. temporal storm → aikamyrsky (12), temporal rifts → aikarepeämät, chicken of the woods → rikkikääpä (vanha "jalkakääpä" väärä laji), oxblood → häränveri, roof ridge → -katonharja, pounder cap → -murskaussuoja (b019:n "murskaajan kärki" yhtenäistetty); residue-covered palautettu → karstainen (linjaus)
+- r003: 194 korjausta. lamb → karitsa, karjo → karju, brown hare → rusakko, marsh deer → suopeura, status → asema, veil → huntu, beenade → mehiläisnaatti, Notes → Merkinnät; Öykkärin X; "Hylätty Toivo -X" (iso T → yhtenäistetään)

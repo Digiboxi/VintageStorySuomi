@@ -4,3 +4,4 @@ work/batches/
 work/termbase.tsv
 __pycache__/
 *.pyc
+work/review/
